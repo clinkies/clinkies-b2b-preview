@@ -1,0 +1,10 @@
+# GitHub Pages should publish generated website pages, not authoring templates.
+exclude:
+  - src
+  - scripts
+  - preview
+  - README.md
+  - PUBLISHING.md
+  - VERIFICATION.md
+  - ASSET-SOURCES.md
+  - MATERIALS-NEEDED.md
