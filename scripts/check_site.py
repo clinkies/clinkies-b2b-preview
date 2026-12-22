@@ -1,6 +1,7 @@
 """Validate every generated page without third-party dependencies."""
 import json,re,hashlib
 from pathlib import Path
+from indexing import page_robots
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote,parse_qs
 ROOT=Path(__file__).resolve().parents[1]
@@ -16,7 +17,7 @@ def check():
   text=f.read_text(); d=Document(text)
   def need(ok,msg):
    if not ok: errors.append(label+': '+msg)
-  need(len(re.findall(r'<h1\b',text))==1,'one H1');need('lang="en-AU"' in text,'Australian English');need('content="noindex, nofollow"' in text,'noindex')
+  need(len(re.findall(r'<h1\b',text))==1,'one H1');need('lang="en-AU"' in text,'Australian English');need(any(t=='meta' and a.get('name')=='robots' and a.get('content')==page_robots(cfg,p['slug']) for t,a in d.tags),'configured robots directive')
   titles+=re.findall(r'<title>(.*?)</title>',text)
   descriptions += [a.get('content') for t,a in d.tags if t=='meta' and a.get('name')=='description']
   need('brand-header' in text and 'brand-footer' in text,'shared shell');need(not any(t=='form' for t,a in d.tags),'no local forms')

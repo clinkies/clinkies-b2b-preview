@@ -1,6 +1,6 @@
 # Clinkies page URLs
 
-All 25 pages remain `noindex, nofollow` during preview.
+All 25 existing pages are open for crawling and indexing by owner request (22 December 2026).
 
 - [Home](https://clinkies.com.au/)
 - [Wholesale & Manufacturing](https://clinkies.com.au/wholesale-manufacturing/)

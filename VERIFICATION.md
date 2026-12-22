@@ -19,3 +19,9 @@ The earlier checks missed actual text contrast on preserved wholesale sections. 
 A read-only DOM contrast probe is stored in scripts/contrast-probe.js for browser-driven regression checks. It composites solid background colours through ancestors and checks ordinary text at4.5:1, large text at3:1. Image/gradient backgrounds and general accessibility conformance require visual review. All25 pages at five widths passed this text scan and document-overflow checks. The three supplied problem regions were also visually checked. This is not an exhaustive WCAG certification.
 
 Local CSS caching was observed during verification. Generated stylesheet/script URLs now use content fingerprints; check_site.py verifies that each fingerprint matches its file. This prevents a fresh page from silently using an old style version after deployment.
+
+## Indexing release — explicit owner instruction
+
+On 22 December 2026 the owner replaced the prior preview-only instruction and requested all25 existing pages open for crawling and indexing. All25 current approvals are true, preview is false, generated robots meta tags are index,follow, the XML sitemap contains all25 verified self-canonical pages, and robots.txt allows public crawling. Canonical URLs, page paths, CNAME and DNS remain unchanged. The footer preview label was removed.
+
+Four indexing-policy tests cover approved live pages, preview overrides, unapproved/unverified exclusions and cross-domain canonical exclusion from the sitemap. Existing HTML/metadata/link checks now validate the configured robots state instead of requiring preview noindex. Search engine submission and actual indexing are separate from this release; neither is claimed.

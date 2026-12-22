@@ -12,6 +12,7 @@ if [ "$(git branch --show-current)" != 'main' ]; then
   exit 1
 fi
 python3 scripts/build.py
+python3 scripts/test_indexing.py
 python3 scripts/check_site.py
 python3 scripts/check_home_redesign.py
 python3 scripts/check_editorial_site.py

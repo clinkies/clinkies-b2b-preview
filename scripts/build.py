@@ -2,6 +2,7 @@
 import json,html,re,struct,hashlib
 from editorial_home import render_home
 from editorial_pages import render_page, seo_head
+from indexing import page_robots,sitemap_urls
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 CFG=json.loads((ROOT/'src/site-config.json').read_text()); PAGES=json.loads((ROOT/'src/content.json').read_text()); BY={p['slug']:p for p in PAGES}
@@ -23,7 +24,7 @@ def build(p):
  footer='<footer class="brand-footer"><div class="container"><div class="footer-heading">'+internal('','CLINKIES','footer-wordmark')+'<p>Your design. Our factory.<br>Custom neoprene stubby holders for Australia.</p>'+external('shop','Visit the Official Shop','button button-light')+'</div><div class="footer-sitemap">'
  for name,slugs in [('Discover',['','about','design-customisation','pricing','faq','contact']),('Manufacturing',['wholesale-manufacturing','our-factory','manufacturing-process','quality-control']),('Products',['products']+[x['slug'] for x in PRODUCTS.values()]),('Occasions',scenarios)]:
   footer+='<div><h2>'+name+'</h2>'+''.join(internal(s) for s in slugs)+'</div>'
- footer+='</div><div class="footer-bottom"><p>© Clinkies · Brand & manufacturing website · Preview</p><div>'+external('official','Official Website','text-link')+external('reviews','Reviews','text-link')+external('email','info@clinkies.com','text-link')+'</div></div></div></footer>'
+ footer+='</div><div class="footer-bottom"><p>© Clinkies · Brand & manufacturing website</p><div>'+external('official','Official Website','text-link')+external('reviews','Reviews','text-link')+external('email','info@clinkies.com','text-link')+'</div></div></div></footer>'
  crumbs='<nav class="breadcrumbs container" aria-label="Breadcrumb">'+internal('','Home')
  if '/' in p['slug']:crumbs+=' <span>/</span> '+internal('products' if p['slug'].startswith('products/') else '', 'Products' if p['slug'].startswith('products/') else 'Occasions')
  if p['slug'].startswith('occasions/'):crumbs=crumbs.replace('href="'+link('')+'">Occasions','href="'+link('')+'#occasions">Occasions')
@@ -52,7 +53,7 @@ def build(p):
  theme_color='#FAF8F4'
  header=header.replace('Request a Quote','Get a Quote')
  footer=footer.replace('>CLINKIES</a>','>'+image('logo','Clinkies',False)+'</a>')
- robots='index, follow' if CFG['indexing'][p['slug']]['approved'] and not CFG['preview'] else CFG['robots']
+ robots=page_robots(CFG,p['slug'])
  doc=f'''<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="{robots}"><title>{e(p['title'])}</title><meta name="description" content="{e(description)}"><meta name="theme-color" content="{theme_color}"><link rel="icon" href="{prefix}assets/logo.webp"><link rel="stylesheet" href="{prefix}styles.css"><link rel="stylesheet" href="{prefix}brand.css"><script src="{prefix}script.js" defer></script>{extra}</head><body{bodyclass}>{header}{crumbs}{main}{footer}</body></html>'''
  # Content fingerprints prevent previously cached CSS/JS from masking a published fix.
  for asset in ['styles.css','brand.css','editorial.css','editorial-pages.css','script.js']:
@@ -63,14 +64,13 @@ for p in PAGES:build(p)
 manifest=[{'name':p['name'],'path':'/'+PATH(p['slug']),'url':CFG['domain']+'/'+PATH(p['slug']),'kind':p.get('kind','guide')} for p in PAGES]
 (ROOT/'PAGE-MANIFEST.json').write_text(json.dumps(manifest,indent=2)+'\n')
 (ROOT/'LINK-MAP.json').write_text(json.dumps({'internal':manifest,'external':CFG['external_links']},indent=2)+'\n')
-(ROOT/'URLS.md').write_text('# Clinkies page URLs\n\nAll 25 pages remain `noindex, nofollow` during preview.\n\n'+''.join('- ['+p['name']+']('+p['url']+')\n' for p in manifest))
+(ROOT/'URLS.md').write_text('# Clinkies page URLs\n\nAll 25 existing pages are open for crawling and indexing by owner request (22 December 2026).\n\n'+''.join('- ['+p['name']+']('+p['url']+')\n' for p in manifest))
 print('Built',len(PAGES),'static pages')
 
-# The preview has no indexable pages. Opening indexing requires a deliberate page-level review.
+# Only indexable, verified self-canonical pages are listed.
 from xml.etree.ElementTree import Element,SubElement,tostring
 urlset=Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
-for p in PAGES:
- decision=CFG['indexing'][p['slug']]
- if not CFG['preview'] and decision['approved'] and decision.get('verified_200') and decision['canonical']==CFG['domain']+'/'+PATH(p['slug']):
-  item=SubElement(urlset,'url');SubElement(item,'loc').text=decision['canonical']
+for url in sitemap_urls(CFG,PAGES):
+ item=SubElement(urlset,'url');SubElement(item,'loc').text=url
 (ROOT/'sitemap.xml').write_bytes(b'<?xml version="1.0" encoding="UTF-8"?>\n'+tostring(urlset,encoding='utf-8'))
+(ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: '+CFG['domain'].rstrip('/')+'/sitemap.xml\n')
