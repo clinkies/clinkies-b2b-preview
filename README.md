@@ -37,3 +37,7 @@ For WordPress migration: recreate shared header/footer in the theme, move the 25
 Official Clinkies product and process images only. No competitor imagery or generated factory pictures. Some official collection images are product mockups; they do not establish a customer relationship. Existing manufacturing copy is retained, with no new claims about Australian manufacture, factory size, certification, OEM capability or customer counts.
 
 See `ASSET-SOURCES.md`, `MATERIALS-NEEDED.md` and `VERIFICATION.md` for provenance, gaps and verification scope. Exact product dimensions need confirmation because several official descriptions conflict with displayed construction/fit information; the pages identify known material, thickness and construction and direct buyers to confirm fit.
+
+## One-command publishing
+
+The local checkout tracks `origin/main`. After the one-time GitHub CLI authorisation, run `./scripts/publish.sh "Update description"` to build, check, commit and push. See [PUBLISHING.md](PUBLISHING.md). Repository credentials are configured locally and are never included in project files.
