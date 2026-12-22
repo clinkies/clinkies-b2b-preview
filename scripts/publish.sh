@@ -13,6 +13,8 @@ if [ "$(git branch --show-current)" != 'main' ]; then
 fi
 python3 scripts/build.py
 python3 scripts/check_site.py
+python3 scripts/check_home_redesign.py
+python3 scripts/check_editorial_site.py
 git diff --check
 git fetch origin main
 if ! git merge-base --is-ancestor origin/main HEAD; then

@@ -1,14 +1,9 @@
-# Real materials and confirmations to add
+# 仍需补充或确认的真实材料
 
-These gaps do not prevent prototype review. Do not fill them with invented claims or generated factory imagery.
-
-1. **Measured specifications for all five products:** flat/assembled height, diameter, base size, print area, seam allowance and compatible can/bottle sizes. Existing official descriptions contain inconsistent measurements or fit wording. Supply approved dimension diagrams and artwork templates before publishing exact figures.
-2. **More original factory photography:** a wide production-floor view, printing, heat transfer, stitching, base finishing, inspection and packaging. Current process images are reused from the official Clinkies manufacturing page; there are no invented factory interiors.
-3. **Print-test and QC examples:** original phone-camera photographs, preferably approved artwork beside the test print and final product, with permission to show customer artwork. Add a factual, approved explanation of the adjustment performed.
-4. **Finished product detail shots:** consistent front, back, seam, base and edge views for each construction. The current real official images vary in lighting and presentation.
-5. **Scene photography:** authorised wedding, corporate, sporting and celebration examples. Current scene images come from official collections and include mockups; they are not presented as verified case studies or customer endorsements.
-6. **Brand history:** approved founding story and named team details if you want a richer About page. No founding date, staff count or unverified company history has been added.
-7. **Operational confirmations:** current minimum quantities by style, artwork-proof procedure, print-test availability/cost, production estimates, delivery scope/exclusions and repeat-order process. These should be confirmed per order until a published policy is approved.
-8. **Brand files:** vector logo and approved alternate light logo for future design work. The existing official WebP logo is retained.
-
-Search indexing remains disabled. Review each page's unique usefulness and these facts before deciding which pages should be indexed on commercial hosting.
+1. 五款产品统一拍摄的正面、背面、底部、缝线和包边细节图。当前通过尺寸、背景和留白统一卡片，保留真实照片的实际颜色，不伪造统一摄影。
+2. 企业、生日、俱乐部订单的可公开案例照片，以及客户需求、确切产品款式和授权范围。当前不把普通商品图片包装为这些客户案例。
+3. 可公开使用的设计前后原图与最终图，以及背景去除、亮度/清晰度、背景扩展和原创设计实例。没有制作虚假Before/After。
+4. 工厂广角、工作人员、测试印刷、检验、底部/缝线检查及包装照片。现有工厂图片仅来自原项目官方生产内容。
+5. 五款产品经确认的成品尺寸、适配罐/瓶和印刷模板；旧官网部分规格描述不一致，仍需确认。
+6. About页面的真实品牌历史、团队信息；不添加未经核实的成立年份、员工数或工厂位置。
+7. 客户上传照片用于后续商业作品集的展示授权范围；本轮仅引用同品牌官网已公开照片，并提供源评价链接。

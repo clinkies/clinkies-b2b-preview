@@ -1,17 +1,13 @@
-# Verification — multi-page build, 22 December 2026
+# Verification — editorial redesign, 22 December 2026
 
-## Automated checks
+Build and all three validation scripts pass for25 pages. Static checks cover unique metadata, oneH1, en-AU, noindex, canonical/OG/JSON-LD, product comparisons, image files, internal destinations/fragments, central external destinations, no local forms and preserved CNAME. Preview sitemap contains no URLs.
 
-`python3 scripts/build.py` generates 25 HTML pages. `python3 scripts/check_site.py` passes for all 25: unique titles/descriptions, one H1, en-AU, noindex, shared header/footer, no local forms, local image existence and intrinsic dimensions, every internal destination and fragment, configured external links and no UTM parameters. CNAME remains clinkies.com.au.
+Browser: all25 pages at1440,1280,768,390 and375px (125 checks) had no horizontal document overflow, oneH1 and loaded hero images. All pages were scrolled through; every image loaded. No console warnings/errors were observed. Mobile menu, Escape, native FAQ keyboard controls and desktop dropdowns were checked. Shared product, wedding and manufacturing layouts were visually reviewed on desktop/mobile.
 
-## Browser checks
+Independent review against57049d4 found no Critical or Important issues. Original src/wholesale.html, styles.css and CNAME remain unchanged. New CSS overlays the approved editorial palette; all previous paths remain.
 
-All 25 routes loaded in the Codex browser at 1440 × 1000 and 390 × 844. No horizontal document overflow on any route. One H1 on each route. No broken loaded images or console warnings/errors observed. Image file paths are also checked statically, including lazy images.
+All25 external HTTP destinations returned200; mailto syntax only was checked. Public deployment and exact HTML equality are verified separately after pushing.
 
-Mobile navigation and nested product disclosure were opened and inspected. Shared FAQ disclosures use native details/summary. Homepage desktop/mobile and the preserved manufacturing page were visually inspected. Independent code review found three shared CSS collisions/contrast issues; outline buttons and new factory-gallery rules were scoped, and footer utility link colours corrected.
+Local PerformanceObserver probes sampled homepage, product and manufacturing pages at1440/390px without resource caching or CPU/network throttling. These are local lab observations, not field CWV or an INP assessment. A single mobile homepage CLS outlier0.249 was not reproduced in five same-width cold reloads (all0) or four viewport transition checks. Production field testing remains necessary; no Core Web Vitals pass is claimed.
 
-## Sources and limitations
-
-Official product, collection and ordering destinations were fetched during development and returned HTTP 200; asset provenance is in ASSET-SOURCES.md. Exact dimensions are deliberately left for confirmation because official descriptions contain inconsistencies. No production lead time, physical sample entitlement, factory location/size/certification/OEM or customer counts were invented. The original wholesale main copy remains preserved.
-
-All 25 pages remain noindex, nofollow. This is prototype verification, not a claim of exhaustive accessibility certification or search readiness. Live deployment is recorded separately after upload; local checks do not establish that production has updated.
+Product close-ups/confirmed dimensions, additional authorised client cases, before/after design assets and brand history remain material gaps. See MATERIALS-NEEDED.md. No new prices, ratings, fake cases or unsupported factory facts were added.

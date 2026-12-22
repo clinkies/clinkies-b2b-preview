@@ -2,8 +2,8 @@
   {
     "slug": "",
     "name": "Home",
-    "h1": "Custom stubby holders. Made for your people.",
-    "intro": "Clinkies makes custom neoprene stubby holders for Australian businesses, weddings, clubs and celebrations. Explore our products, design support and factory process here, then personalise, request a quote or place your order on our official shop.",
+    "h1": "Custom Stubby Holders, Made Personal.",
+    "intro": "Clinkies manufactures custom neoprene stubby holders for Australian weddings, businesses and celebrations, with personalised artwork, flexible quantities and Australia-wide delivery.",
     "image": "hero",
     "sections": [
       {
@@ -32,18 +32,44 @@
     ],
     "faqs": [
       [
-        "Where do I place an order?",
-        "Use a Shop or Design Your Own link to continue to clinkies.com. Product configuration, payment and order handling take place there."
+        "Can I order just one stubby holder?",
+        "Yes. Orders can start with one holder. Quantities, design variations and current options are confirmed when you order."
       ],
       [
-        "Can I speak to someone before choosing?",
-        "Yes. Use the official contact page for general help, or the business quote page for quantities, artwork and delivery requirements."
+        "Can you help me create a design?",
+        "Yes. Share your photo, logo or wording. Standard artwork assistance is included; specialised recreation or unusually complex requests are discussed before work begins."
+      ],
+      [
+        "Will I receive a digital artwork proof?",
+        "Yes. You can check the layout, spelling, names and dates in a digital proof before approving production."
+      ],
+      [
+        "Do you offer bulk pricing?",
+        "Yes. Pricing varies with style and quantity. Request a quote for your wholesale order, branded merchandise or event."
+      ],
+      [
+        "Can I use different photos or names?",
+        "Yes. Share your variations before ordering so the team can confirm artwork preparation, print runs and pricing."
+      ],
+      [
+        "Can you arrange a print test before production?",
+        "Discuss print testing for your order. Availability, timing and any cost are confirmed individually; a free physical sample is not included with every order."
+      ],
+      [
+        "How long does production and delivery take?",
+        "Timing depends on artwork approval, quantity, production scheduling and your delivery postcode. Tell us your event date before ordering."
+      ],
+      [
+        "Do you deliver Australia-wide?",
+        "Yes. Metro, regional and remote deliveries are available. Delivery costs and timing depend on the order and postcode."
       ]
     ],
     "products": [
       "foldable",
       "stitched",
-      "slim"
+      "slim",
+      "standard",
+      "overlocked"
     ],
     "related": [
       "business-stubby-holders",
@@ -53,8 +79,8 @@
     "cta": "design",
     "cta_label": "Design Your Own",
     "kind": "home",
-    "description": "Explore Clinkies custom neoprene stubby holders, factory manufacturing, design support and ideas for Australian businesses, weddings and events.",
-    "title": "Home | Clinkies"
+    "description": "Custom neoprene stubby holders from Clinkies: own-factory manufacturing, personalised artwork, single or bulk orders for Australian weddings, businesses and events.",
+    "title": "Custom Stubby Holder Manufacturer & Design | Clinkies"
   },
   {
     "slug": "wholesale-manufacturing",
@@ -65,14 +91,14 @@
     "sections": [],
     "faqs": [],
     "kind": "preserved",
-    "description": "Discover Clinkies factory manufacturing, five neoprene styles, print testing and wholesale supply for Australian retailers, distributors and brands.",
-    "title": "Wholesale & Manufacturing | Clinkies"
+    "description": "Explore Clinkies own-factory manufacturing, custom printing, quality checks and wholesale supply for Australian retailers, distributors and brands.",
+    "title": "Custom Stubby Holder Manufacturer & Wholesale Supplier"
   },
   {
     "slug": "business-stubby-holders",
     "name": "Business & Corporate Events",
     "h1": "Custom stubby holders for businesses.",
-    "intro": "Clinkies creates branded neoprene stubby holders for Australian businesses, corporate events, clubs and promotional campaigns. Compare styles, plan your logo placement and prepare a procurement brief before requesting a quote or ordering through the official Clinkies shop.",
+    "intro": "Clinkies manufactures branded neoprene stubby holders for Australian businesses, corporate events and promotional campaigns. Our own factory connects logo preparation, custom printing and finishing for staff gifts, customer merchandise and bulk orders.",
     "image": "business",
     "sections": [
       {
@@ -126,14 +152,28 @@
     "cta": "quote",
     "cta_label": "Request a Business Quote",
     "collection": "business",
-    "title": "Business & Corporate Events | Clinkies",
-    "description": "Clinkies creates branded neoprene stubby holders for Australian businesses, corporate events, clubs and promotional campaigns. Compare styles, plan your logo placement and prepare a procurement brief before requesting a quote or ordering through the official Clinkies shop."
+    "title": "Branded Stubby Holder Production for Businesses | Clinkies",
+    "description": "Plan branded neoprene merchandise with Clinkies. Compare constructions, prepare logo artwork and organise corporate gifts, event orders or repeat supply.",
+    "design_directions": [
+      [
+        "Corporate events",
+        "Keep the event identity, business logo and date in a clear hierarchy. Consider how the holder fits into delegate bags or welcome packs."
+      ],
+      [
+        "Staff & client gifts",
+        "A personalised team name or short message can sit alongside the brand. Group individual versions clearly in the artwork brief."
+      ],
+      [
+        "Retail & repeat supply",
+        "Retain approved files and order references. Review sponsor logos, contact information and style requirements before each new production run."
+      ]
+    ]
   },
   {
     "slug": "wedding-stubby-holders",
     "name": "Wedding Stubby Holders",
     "h1": "Wedding stubby holders, with your story on them.",
-    "intro": "Clinkies makes personalised neoprene stubby holders for Australian weddings, from simple names and dates to photographs and illustrated designs. Plan your favours, compare holder styles and continue to the official wedding collection to select and order your design.",
+    "intro": "Clinkies makes custom neoprene wedding stubby holders for Australian couples, combining personal artwork with own-factory production. From names and dates to photographs and illustrated designs, plan a favour that feels part of your celebration.",
     "image": "wedding",
     "sections": [
       {
@@ -172,6 +212,14 @@
       [
         "Which style is easiest to pack in favour bags?",
         "The 3mm foldable style packs flat. Compare its fit with your drinks and the space in your favour bags before choosing."
+      ],
+      [
+        "How many wedding favours should we order?",
+        "Start with your guest list, then include the wedding party and any keepsakes you want to retain. Confirm quantities for each personalised version before ordering."
+      ],
+      [
+        "When should we finalise our artwork?",
+        "Allow time for a proof, any revisions, production and delivery. Tell the team your wedding date and delivery postcode early; confirm the schedule for your order before committing."
       ]
     ],
     "products": [
@@ -186,14 +234,33 @@
     ],
     "cta": "wedding",
     "cta_label": "Shop Wedding Designs",
-    "title": "Wedding Stubby Holders | Clinkies",
-    "description": "Clinkies makes personalised neoprene stubby holders for Australian weddings, from simple names and dates to photographs and illustrated designs. Plan your favours, compare holder styles and continue to the official wedding collection to select and order your design."
+    "title": "Wedding Stubby Holder Design & Preparation | Clinkies",
+    "description": "Plan personal wedding favours with Clinkies: lettering, photos, illustrated designs, holder comparisons and a practical artwork and production checklist.",
+    "design_directions": [
+      [
+        "Minimal lettering",
+        "Names, a date and thoughtful spacing let a simple monogram carry the favour. Use a strong contrast between the lettering and background."
+      ],
+      [
+        "Florals & botanicals",
+        "Choose botanical details that relate to your stationery or table flowers. Leave the names clear rather than placing text over a busy motif."
+      ],
+      [
+        "Photographs & illustration",
+        "A favourite couple photo or a hand-drawn interpretation makes a personal centrepiece. Supply a sharp original image and identify the details that matter."
+      ]
+    ],
+    "project": {
+      "image": "customer-wedding",
+      "title": "A personal wedding detail, in print.",
+      "text": "A public customer photograph shared by N Courtman-Kalms shows a dark holder with white Mrs and Mrs Watkins lettering and botanical artwork. It is a real finished design; the original order brief and full product specification are not published."
+    }
   },
   {
     "slug": "design-customisation",
     "name": "Design & Customisation",
     "h1": "From your idea to print-ready artwork.",
-    "intro": "Clinkies helps prepare custom stubby holder artwork using logos, photographs, lettering and personalised details. Learn how to supply a clear brief, review a digital proof and choose print layouts that suit the holder before continuing to the official design tool.",
+    "intro": "Clinkies prepares personalised stubby holder artwork for Australian businesses, weddings and gifts. Photo editing, logo preparation, original design and digital proofs connect your idea to custom neoprene printing in our own factory.",
     "image": "hand-drawn",
     "sections": [
       {
@@ -215,8 +282,7 @@
       {
         "title": "Make your proof review deliberate.",
         "paragraphs": [
-          "Check every name, digit, date and contact detail. Review the crop, text hierarchy and which side carries each element. A digital proof confirms the planned artwork, while a print test can help assess actual output where arranged for the order.",
-          "Use the official Design Your Own product page to select options and submit your idea. For a business brief with several versions or a larger quantity, the quote page is the more direct starting point."
+          "Check every name, digit, date and contact detail. Review the crop, text hierarchy and which side carries each element. A digital proof confirms the planned artwork, while a print test can help assess actual output where arranged for the order."
         ],
         "bullets": []
       }
@@ -246,8 +312,22 @@
     ],
     "cta": "design",
     "cta_label": "Start Your Custom Design",
-    "title": "Design & Customisation | Clinkies",
-    "description": "Clinkies helps prepare custom stubby holder artwork using logos, photographs, lettering and personalised details. Learn how to supply a clear brief, review a digital proof and choose print layouts that suit the holder before continuing to the official design tool."
+    "title": "Stubby Holder Artwork Preparation & Design | Clinkies",
+    "description": "Explore Clinkies artwork preparation: photo editing, logo layouts, lettering, personalised details and digital proofs for custom neoprene stubby holders.",
+    "design_directions": [
+      [
+        "Photo preparation",
+        "Background removal, brightness adjustment, clarity enhancement and background extension help prepare a photograph for its layout. Original detail and image quality still matter."
+      ],
+      [
+        "Lettering & artwork",
+        "Custom lettering, logo preparation, original artwork and personalised names or dates can be combined around the chosen print area."
+      ],
+      [
+        "Scope & fees",
+        "A digital proof and standard artwork help are included. Specialised recreation or unusually complex requests are discussed and quoted before work begins."
+      ]
+    ]
   },
   {
     "slug": "our-factory",
@@ -260,7 +340,7 @@
         "title": "Manufacturing involves more than a printed logo.",
         "paragraphs": [
           "A finished holder brings together material, artwork placement and the chosen construction. Production begins with a design prepared for the holder, then moves through printing and transfer before sewing and other finishing work.",
-          "Our factory photographs show the equipment and process used for these stages. They are views of production work, not claims about the factory’s size, capacity or location. Clinkies does not make an Australian-manufactured claim on this website."
+          "Our own production factory brings the printing and finishing stages into the same manufacturing process. The photographs below show real equipment and production work used by Clinkies."
         ],
         "bullets": []
       },
@@ -289,10 +369,6 @@
       [
         "Can I see the production process?",
         "The photographs and manufacturing guide show printing, heat transfer and sewing. Additional order-specific updates can be discussed with the team."
-      ],
-      [
-        "Do you publish factory capacity or certifications?",
-        "No unverified capacity or certification claims are published here. Raise any procurement evidence requirements before ordering."
       ]
     ],
     "related": [
@@ -306,8 +382,8 @@
       "printing",
       "heat-press"
     ],
-    "title": "Our Factory | Clinkies",
-    "description": "Clinkies has its own factory producing custom neoprene stubby holders for customers across Australia. Explore the printing, heat-transfer and sewing stages behind the product, and see how artwork preparation and finishing work together on a custom order."
+    "title": "Our Stubby Holder Factory & Manufacturing | Clinkies",
+    "description": "See real Clinkies factory photographs and learn how artwork, sublimation printing, heat transfer and sewing come together in custom stubby holder production."
   },
   {
     "slug": "manufacturing-process",
@@ -328,7 +404,7 @@
         "title": "Print, transfer and construct.",
         "paragraphs": [
           "Approved artwork is printed onto sublimation transfer paper. Heat and pressure transfer the design onto prepared neoprene. Material handling, alignment and the chosen construction all affect the finished appearance.",
-          "Sewing and other finishing work follow printing. A foldable holder and a structured holder do not have the same construction, so discuss the base and edge finish as part of product selection. The six-step order view below groups these production activities for clarity."
+          "Sewing and other finishing work follow printing. A foldable holder and a structured holder do not have the same construction, so discuss the base and edge finish as part of product selection. The seven stages below separate printing from sewing and finishing so you can see what happens after approval."
         ],
         "bullets": []
       },
@@ -363,8 +439,8 @@
     "cta": "quote",
     "cta_label": "Plan Your Order",
     "process": true,
-    "title": "Manufacturing Process | Clinkies",
-    "description": "Clinkies produces custom neoprene stubby holders through artwork preparation, proof approval, printing, sewing, inspection and dispatch. This guide explains the order journey and where your decisions matter, including optional print testing arranged for specific requirements."
+    "title": "How Custom Stubby Holders Are Manufactured | Clinkies",
+    "description": "Follow Clinkies custom stubby holder process, from artwork and proof approval to print testing, heat transfer, sewing, quality inspection and dispatch."
   },
   {
     "slug": "quality-control",
@@ -385,7 +461,7 @@
         "title": "The finished product needs its own checks.",
         "paragraphs": [
           "Inspection considers the print and the construction together. Text and logos should remain legible and suitably placed. Stitching is checked for visible gaps or missed areas, while the top edge and fitted base are reviewed according to the product style.",
-          "These checks help identify visible defects before packing. They do not create an unqualified promise that every possible colour, fit or usage expectation is guaranteed. Tell us about a requirement that is critical to your purchase before production begins."
+          "Checks cover visible print clarity, seam consistency, edge finishing and the base where fitted. Share critical artwork or fit requirements before production so they can be considered as part of the order."
         ],
         "bullets": []
       },
@@ -419,14 +495,18 @@
     ],
     "cta": "quote",
     "cta_label": "Discuss Your Quality Requirements",
-    "title": "Quality Control | Clinkies",
-    "description": "Clinkies checks custom stubby holder artwork, print detail, stitching and finished construction. Learn what a digital proof confirms, how order-specific print testing can help and which details to discuss before a bulk order goes into production."
+    "title": "Stubby Holder Print Testing & Quality Control | Clinkies",
+    "description": "Learn how Clinkies reviews print tests, photo brightness, stitching, bases and finished holders, with order-specific testing and production communication.",
+    "gallery": [
+      "print-sheet",
+      "sewing"
+    ]
   },
   {
     "slug": "products",
     "name": "Products",
     "h1": "Find the right neoprene stubby holder.",
-    "intro": "Compare Clinkies’ five custom neoprene stubby holder styles: 3mm foldable, fully stitched and slim, plus 5mm standard and overlocked. Explore construction, print layout and use cases here, then configure your chosen product in the official shop.",
+    "intro": "Clinkies manufactures five core neoprene stubby holder styles for Australian gifts, events and branded merchandise. Compare 3mm and 5mm constructions, print layouts and finishing details before choosing the product for your own design.",
     "image": "standard",
     "sections": [
       {
@@ -446,10 +526,10 @@
         "bullets": []
       },
       {
-        "title": "Move from comparison to ordering.",
+        "title": "Understand what changes with the style.",
         "paragraphs": [
-          "Each product guide includes a direct purchase link to the corresponding Clinkies product. The official shop is the source for current options, availability and pricing. This brand website does not calculate a basket or accept payment.",
-          "For larger orders, several versions or repeat supply, request a quote with the style names, quantities and delivery postcode. Include any event deadline so the team can review a realistic schedule."
+          "The main differences are material thickness, flat-folding or structured construction, base treatment and the finishing edge. Print layouts also differ: two-sided artwork suits foldable styles, while selected constructions support a wraparound design.",
+          "Choose around the drink first, then consider how the holder will be distributed or presented. For base printing, start with the fully stitched style and confirm your artwork placement."
         ],
         "bullets": []
       }
@@ -482,14 +562,14 @@
     ],
     "cta": "shop",
     "cta_label": "Shop All Styles",
-    "title": "Products | Clinkies",
-    "description": "Compare Clinkies’ five custom neoprene stubby holder styles: 3mm foldable, fully stitched and slim, plus 5mm standard and overlocked. Explore construction, print layout and use cases here, then configure your chosen product in the official shop."
+    "title": "Neoprene Stubby Holder Construction Guide | Clinkies",
+    "description": "Compare five Clinkies neoprene constructions: 3mm foldable, fully stitched and slim, plus 5mm standard and overlocked styles. Plan your print and finish."
   },
   {
     "slug": "pricing",
     "name": "Pricing",
     "h1": "Plan the order before comparing the price.",
-    "intro": "Clinkies pricing depends on the selected stubby holder style, quantity and customisation requirements. Use this guide to prepare a comparable brief, then view the current official price list or request a business quote on clinkies.com.",
+    "intro": "Clinkies prices custom neoprene stubby holder orders around construction, quantity and artwork requirements. This guide helps Australian buyers prepare a useful brief for our own-factory production; current prices and quotes are available from Clinkies.",
     "image": "foldable",
     "sections": [
       {
@@ -509,10 +589,9 @@
         "bullets": []
       },
       {
-        "title": "Keep ordering on the official shop.",
+        "title": "Keep a clear order reference.",
         "paragraphs": [
-          "Product options, shipping charges and the checkout total are handled on clinkies.com. Review the final configuration there before paying. For procurement that needs a tailored answer, use the quote page rather than treating this guide as a quotation.",
-          "Save the confirmed order details with the approved proof. That gives your team a clear reference for the selected product, artwork and agreed delivery expectations."
+          "Save the confirmed product configuration and approved proof together. For a repeat order, identify any changes to quantity, names, delivery destination or required arrival date. A previous quote does not automatically set the terms of a new run."
         ],
         "bullets": []
       }
@@ -538,14 +617,28 @@
     ],
     "cta": "pricing",
     "cta_label": "View Current Official Pricing",
-    "title": "Pricing | Clinkies",
-    "description": "Clinkies pricing depends on the selected stubby holder style, quantity and customisation requirements. Use this guide to prepare a comparable brief, then view the current official price list or request a business quote on clinkies.com."
+    "title": "Wholesale Order Planning & Pricing Guide | Clinkies",
+    "description": "Understand the details behind a Clinkies quote: holder style, order quantity, artwork variations, print tests and delivery. Check current official pricing.",
+    "design_directions": [
+      [
+        "50–100 holders",
+        "Plan a smaller branded run or event order. Count artwork versions as well as total units."
+      ],
+      [
+        "200–500 holders",
+        "For wider distribution, check the design brief and delivery arrangements before approving the run."
+      ],
+      [
+        "1,000+ holders",
+        "Discuss larger wholesale requirements, repeat supply and production scheduling with the team. Quantities are examples, not fixed price tiers."
+      ]
+    ]
   },
   {
     "slug": "about",
     "name": "About Us",
     "h1": "Clinkies, made personal.",
-    "intro": "Clinkies is a custom stubby holder brand with its own neoprene production factory, serving Australian businesses and celebrations. We bring together design preparation, product choice and manufacturing so a logo, photograph or personal message can become a useful keepsake.",
+    "intro": "Clinkies is a personalised neoprene stubby holder brand with its own production factory, serving Australian businesses, couples and gift buyers. We bring artwork preparation, custom printing and finishing together around the details of your order.",
     "image": "hero",
     "sections": [
       {
@@ -559,16 +652,15 @@
       {
         "title": "A brand with production behind it.",
         "paragraphs": [
-          "Clinkies has its own factory for custom neoprene stubby holder production. Artwork preparation connects with printing, heat transfer, sewing and finishing. The manufacturing pages explain those stages using imagery from the official Clinkies site.",
-          "We describe the capabilities relevant to choosing and ordering a holder. We do not publish unverified factory dimensions, capacity, certifications or customer totals, and do not claim Australian manufacture."
+          "Clinkies has its own factory for custom neoprene stubby holder production. Artwork preparation connects with printing, heat transfer, sewing and finishing. The manufacturing pages explain those stages using imagery from the official Clinkies site."
         ],
         "bullets": []
       },
       {
-        "title": "Two websites, one clear ordering destination.",
+        "title": "Practical help, from idea to approval.",
         "paragraphs": [
-          "This brand website helps you explore products, use cases and manufacturing. The official clinkies.com store handles product configuration, quotes, orders and payments. It remains the place to confirm current prices, delivery details and order terms.",
-          "For a first order, start with the product comparison or the occasion most relevant to you. For a repeat business order, send the earlier order reference and explain anything that needs to change. General questions can go through the official contact page."
+          "Our approach starts with the purpose of the holder: the person receiving it, the drink it needs to fit and the artwork it will carry. We help organise those details into a design that can be reviewed before production.",
+          "For repeat buyers, a clear approved proof and order reference make the next conversation easier. For a first-time gift buyer, a photograph and a few words can be the starting point."
         ],
         "bullets": []
       }
@@ -594,8 +686,8 @@
     ],
     "cta": "reviews",
     "cta_label": "Read Official Reviews",
-    "title": "About Us | Clinkies",
-    "description": "Clinkies is a custom stubby holder brand with its own neoprene production factory, serving Australian businesses and celebrations. We bring together design preparation, product choice and manufacturing so a logo, photograph or personal message can become a useful keepsake."
+    "title": "About Clinkies | Custom Design & Own-Factory Production",
+    "description": "Meet Clinkies, a custom neoprene stubby holder brand with its own production factory, personalised artwork services and delivery across Australia."
   },
   {
     "slug": "faq",
@@ -669,14 +761,14 @@
     ],
     "cta": "contact",
     "cta_label": "Ask the Clinkies Team",
-    "title": "FAQ | Clinkies",
-    "description": "Find answers about Clinkies custom stubby holder styles, artwork proofs, print testing, order quantities and Australia-wide delivery. This guide helps you prepare an order; the official shop and Clinkies team confirm the details for your selected product and brief."
+    "title": "Artwork, Manufacturing & Order FAQs | Clinkies",
+    "description": "Find practical answers about Clinkies artwork proofs, neoprene constructions, small and bulk orders, print testing, production planning and delivery."
   },
   {
     "slug": "contact",
     "name": "Contact",
     "h1": "Let’s work out your next order.",
-    "intro": "Contact Clinkies for product guidance, artwork questions, business quotes or help with an existing stubby holder order. Use the official contact and quote pages on clinkies.com, or email info@clinkies.com. This website does not collect enquiry or payment details.",
+    "intro": "Contact Clinkies for custom neoprene stubby holder artwork, own-factory manufacturing and order enquiries. We help Australian businesses, wedding couples and gift buyers prepare designs, compare constructions and plan quantities before production.",
     "image": "business",
     "sections": [
       {
@@ -698,8 +790,7 @@
       {
         "title": "For an existing order.",
         "paragraphs": [
-          "Include the order reference, the name used for the order and a clear description of the question. If the concern is visual, photographs of the holder and affected area can help the team understand it.",
-          "Contact the official service directly for order-specific advice. This brand website has no customer login, order database or independent support form. We do not publish an unverified telephone number, street address or response-time promise."
+          "Include the order reference, the name used for the order and a clear description of the question. If the concern is visual, photographs of the holder and affected area can help the team understand it."
         ],
         "bullets": []
       }
@@ -725,37 +816,48 @@
     ],
     "cta": "contact",
     "cta_label": "Open Official Contact Page",
-    "title": "Contact | Clinkies",
-    "description": "Contact Clinkies for product guidance, artwork questions, business quotes or help with an existing stubby holder order. Use the official contact and quote pages on clinkies.com, or email info@clinkies.com. This website does not collect enquiry or payment details."
+    "title": "Contact Clinkies | Artwork & Manufacturing Enquiries",
+    "description": "Talk to Clinkies about custom artwork, wholesale production, wedding favours or an existing order. Prepare your brief and contact the official service.",
+    "design_directions": [
+      [
+        "Wholesale & business",
+        "Use Get a Bulk Quote for quantities, artwork versions and manufacturing questions."
+      ],
+      [
+        "Design & product help",
+        "Contact the team with your product link, wording and available original artwork."
+      ],
+      [
+        "Email",
+        "Email info@clinkies.com with your question or existing order reference."
+      ]
+    ]
   },
   {
     "slug": "products/3mm-foldable",
     "name": "3mm Foldable Stubby Holders",
     "h1": "3mm Foldable Stubby Holders",
-    "intro": "Clinkies 3mm foldable stubby holders use 3mm neoprene for custom printed drink holders. Compare their construction, artwork options and practical uses below, then open the official product page to confirm fit, select options and place your order.",
+    "intro": "Clinkies manufactures 3mm foldable neoprene stubby holders with two-sided custom printing for Australian event packs, wedding favours and branded giveaways. The flexible construction folds flat for packing and storage.",
     "image": "foldable",
     "sections": [
       {
         "title": "A practical choice when packing space matters.",
         "paragraphs": [
-          "Choose this style for event packs, mailed promotions or favours that need to travel easily. The flat-folding construction is useful for distributing a larger run without treating each holder as a rigid object.",
-          "These are suggested uses, not a list of customers or a promise of suitability for every container. If your drinks, gift packaging or distribution method impose a specific requirement, check it before selecting a quantity."
+          "Choose this style for event packs, mailed promotions or favours that need to travel easily. The flat-folding construction is useful for distributing a larger run without treating each holder as a rigid object."
         ],
         "bullets": []
       },
       {
-        "title": "Prepare artwork for this construction.",
+        "title": "Packing for the occasion.",
         "paragraphs": [
-          "Prepare each side as a deliberate view. A logo can lead on one side while a photograph or event detail carries the other. Keep the main message readable rather than filling every available space with small text.",
-          "You can include an authorised logo, photograph, names, dates or custom wording. A free digital proof allows you to check the layout before printing. Background removal, image enhancement and lettering assistance can be discussed when preparing the brief."
+          "Keep the two printed views deliberate: a wedding monogram on one side, or a business logo paired with a short event message on the other. The flexible format is useful for welcome bags and mail-outs."
         ],
         "bullets": []
       },
       {
-        "title": "Confirm the details before you order.",
+        "title": "A useful brief for this style.",
         "paragraphs": [
-          "Material thickness, construction and print layout are listed here to help comparison. For exact dimensions, printable templates and container compatibility, confirm the current official product details with the team. This avoids treating a general size description as a fit guarantee.",
-          "Share your quantity, number of design versions and delivery postcode. Tell the team about any fixed arrival date before ordering. Physical print testing can be arranged for order requirements, with scope and any costs agreed separately."
+          "For a mailed campaign, check your complete gift pack rather than the holder alone. For a wedding, count guest gifts and any separate wedding-party versions before choosing the quantity."
         ],
         "bullets": []
       }
@@ -785,7 +887,7 @@
       "quality-control"
     ],
     "cta": "foldable",
-    "cta_label": "Configure & Buy on Clinkies.com",
+    "cta_label": "Personalise This Style",
     "kind": "product",
     "specs": {
       "Material": "Neoprene",
@@ -794,37 +896,38 @@
       "Printing": "Full-colour artwork on both sides",
       "Fit & dimensions": "Confirm for your intended drink on the official product page."
     },
-    "title": "3mm Foldable Stubby Holders | Clinkies",
-    "description": "Clinkies 3mm foldable stubby holders use 3mm neoprene for custom printed drink holders. Compare their construction, artwork options and practical uses below, then open the official product page to confirm fit, select options and place your order."
+    "title": "3mm Foldable Stubby Holder Construction | Clinkies",
+    "description": "Explore Clinkies 3mm foldable neoprene holders: flat-packing construction, two-sided custom printing and artwork planning for event packs and wedding favours.",
+    "detail_title": "A holder that travels flat.",
+    "detail_text": "The factory prepares and transfers the printed artwork before the holder is finished. A clear two-sided layout keeps your central message visible when the holder is in use.",
+    "detail_image": "print-sheet",
+    "detail_caption": "Shared factory process photograph; printed transfer artwork."
   },
   {
     "slug": "products/3mm-fully-stitched",
     "name": "3mm Fully Stitched Stubby Holders",
     "h1": "3mm Fully Stitched Stubby Holders",
-    "intro": "Clinkies 3mm fully stitched stubby holders use 3mm neoprene for custom printed drink holders. Compare their construction, artwork options and practical uses below, then open the official product page to confirm fit, select options and place your order.",
+    "intro": "Clinkies manufactures 3mm fully stitched neoprene stubby holders with sewn sides and a stitched base. Australian gift buyers and brands can combine wraparound artwork with a personal message printed underneath.",
     "image": "stitched",
     "sections": [
       {
         "title": "A sewn finish with room for an underside detail.",
         "paragraphs": [
-          "Consider the fully stitched style when the finish is part of the gift. A wedding keepsake, branded collection or personalised presentation can make use of its sewn construction and optional printed base.",
-          "These are suggested uses, not a list of customers or a promise of suitability for every container. If your drinks, gift packaging or distribution method impose a specific requirement, check it before selecting a quantity."
+          "Consider the fully stitched style when the finish is part of the gift. A wedding keepsake, branded collection or personalised presentation can make use of its sewn construction and optional printed base."
         ],
         "bullets": []
       },
       {
-        "title": "Prepare artwork for this construction.",
+        "title": "A small detail underneath.",
         "paragraphs": [
-          "Decide which message belongs around the holder and which belongs underneath. A base detail can be a small personal touch, but it should not carry information that needs to be visible during normal use. Confirm the base artwork separately in the proof.",
-          "You can include an authorised logo, photograph, names, dates or custom wording. A free digital proof allows you to check the layout before printing. Background removal, image enhancement and lettering assistance can be discussed when preparing the brief."
+          "The printed base can carry a date, short dedication or an extra piece of artwork. Plan it as its own composition, then review both the body and underside in the digital proof."
         ],
         "bullets": []
       },
       {
-        "title": "Confirm the details before you order.",
+        "title": "A useful brief for this style.",
         "paragraphs": [
-          "Material thickness, construction and print layout are listed here to help comparison. For exact dimensions, printable templates and container compatibility, confirm the current official product details with the team. This avoids treating a general size description as a fit guarantee.",
-          "Share your quantity, number of design versions and delivery postcode. Tell the team about any fixed arrival date before ordering. Physical print testing can be arranged for order requirements, with scope and any costs agreed separately."
+          "Keep a base message short and place information that must be seen during use on the body. Confirm the base print request with your selected options before approving the order."
         ],
         "bullets": []
       }
@@ -854,7 +957,7 @@
       "quality-control"
     ],
     "cta": "stitched",
-    "cta_label": "Configure & Buy on Clinkies.com",
+    "cta_label": "Personalise This Style",
     "kind": "product",
     "specs": {
       "Material": "Neoprene",
@@ -863,37 +966,38 @@
       "Printing": "Full-colour wraparound artwork; base printing supported",
       "Fit & dimensions": "Confirm for your intended drink on the official product page."
     },
-    "title": "3mm Fully Stitched Stubby Holders | Clinkies",
-    "description": "Clinkies 3mm fully stitched stubby holders use 3mm neoprene for custom printed drink holders. Compare their construction, artwork options and practical uses below, then open the official product page to confirm fit, select options and place your order."
+    "title": "3mm Fully Stitched Stubby Holder & Base Printing | Clinkies",
+    "description": "Discover Clinkies 3mm fully stitched neoprene holders, with sewn sides and base, wraparound artwork and optional base printing for personalised keepsakes.",
+    "detail_title": "A message beyond the wrap.",
+    "detail_text": "Stitching brings the sides and base together. Give the design clear space around construction lines and check the underside composition separately from the main wraparound artwork.",
+    "detail_image": "sewing",
+    "detail_caption": "Shared factory process photograph; sewing and finishing."
   },
   {
     "slug": "products/3mm-slim",
     "name": "3mm Slim Stubby Holders",
     "h1": "3mm Slim Stubby Holders",
-    "intro": "Clinkies 3mm slim stubby holders use 3mm neoprene for custom printed drink holders. Compare their construction, artwork options and practical uses below, then open the official product page to confirm fit, select options and place your order.",
+    "intro": "Clinkies manufactures 3mm slim neoprene stubby holders for narrower cans and bottles. Australian event organisers and beverage brands can use two-sided custom artwork in a compact, flexible construction.",
     "image": "slim",
     "sections": [
       {
         "title": "A narrower format for the drinks you have chosen.",
         "paragraphs": [
-          "Choose a slim holder when your event or promotion uses narrower cans or bottles. The intended container matters more than a similar volume printed on a label; check the shape and product fit before ordering.",
-          "These are suggested uses, not a list of customers or a promise of suitability for every container. If your drinks, gift packaging or distribution method impose a specific requirement, check it before selecting a quantity."
+          "Choose a slim holder when your event or promotion uses narrower cans or bottles. The intended container matters more than a similar volume printed on a label; check the shape and product fit before ordering."
         ],
         "bullets": []
       },
       {
-        "title": "Prepare artwork for this construction.",
+        "title": "Proportion comes first.",
         "paragraphs": [
-          "The taller, narrower format rewards a clear vertical layout. Check a face crop, logo proportions and longer names against the available side area. Keep essential wording away from edges where it may become harder to read.",
-          "You can include an authorised logo, photograph, names, dates or custom wording. A free digital proof allows you to check the layout before printing. Background removal, image enhancement and lettering assistance can be discussed when preparing the brief."
+          "A compact logo, a portrait crop or stacked lettering can make better use of the narrower format than a wide line of text. Check facial features and long names at the final proposed print size."
         ],
         "bullets": []
       },
       {
-        "title": "Confirm the details before you order.",
+        "title": "A useful brief for this style.",
         "paragraphs": [
-          "Material thickness, construction and print layout are listed here to help comparison. For exact dimensions, printable templates and container compatibility, confirm the current official product details with the team. This avoids treating a general size description as a fit guarantee.",
-          "Share your quantity, number of design versions and delivery postcode. Tell the team about any fixed arrival date before ordering. Physical print testing can be arranged for order requirements, with scope and any costs agreed separately."
+          "Send the drink brand or a clear container reference when asking about fit. Two cans with a similar volume can have different diameters, so volume alone is not enough to choose a holder."
         ],
         "bullets": []
       }
@@ -923,7 +1027,7 @@
       "quality-control"
     ],
     "cta": "slim",
-    "cta_label": "Configure & Buy on Clinkies.com",
+    "cta_label": "Personalise This Style",
     "kind": "product",
     "specs": {
       "Material": "Neoprene",
@@ -932,37 +1036,38 @@
       "Printing": "Full-colour artwork on both sides",
       "Fit & dimensions": "Confirm for your intended drink on the official product page."
     },
-    "title": "3mm Slim Stubby Holders | Clinkies",
-    "description": "Clinkies 3mm slim stubby holders use 3mm neoprene for custom printed drink holders. Compare their construction, artwork options and practical uses below, then open the official product page to confirm fit, select options and place your order."
+    "title": "3mm Slim Stubby Holder Fit & Print Guide | Clinkies",
+    "description": "Explore Clinkies 3mm slim neoprene holders for narrower drinks. Compare construction, plan a vertical artwork layout and confirm container fit before ordering.",
+    "detail_title": "Give a slim design room to breathe.",
+    "detail_text": "The print is prepared for the narrower holder format. Review the position of faces, logos and longer names before approval, rather than shrinking a wide layout without checking readability.",
+    "detail_image": "print-sheet",
+    "detail_caption": "Shared factory process photograph; printed transfer artwork."
   },
   {
     "slug": "products/5mm-standard",
     "name": "5mm Standard Stubby Holders",
     "h1": "5mm Standard Stubby Holders",
-    "intro": "Clinkies 5mm standard stubby holders use 5mm neoprene for custom printed drink holders. Compare their construction, artwork options and practical uses below, then open the official product page to confirm fit, select options and place your order.",
+    "intro": "Clinkies manufactures 5mm standard neoprene stubby holders with a structured body and rubber base. Wraparound custom artwork suits Australian brewery merchandise, corporate gifts and personal keepsakes.",
     "image": "standard",
     "sections": [
       {
         "title": "A thicker construction for a substantial feel.",
         "paragraphs": [
-          "A standard 5mm holder is worth considering for business gifts, venue merchandise and event keepsakes when a structured feel is preferred. Its base construction makes it a different product choice from a flat-folding style.",
-          "These are suggested uses, not a list of customers or a promise of suitability for every container. If your drinks, gift packaging or distribution method impose a specific requirement, check it before selecting a quantity."
+          "A standard 5mm holder is worth considering for business gifts, venue merchandise and event keepsakes when a structured feel is preferred. Its base construction makes it a different product choice from a flat-folding style."
         ],
         "bullets": []
       },
       {
-        "title": "Prepare artwork for this construction.",
+        "title": "A structured keepsake.",
         "paragraphs": [
-          "Plan the front-facing detail and the way the design continues around the holder. A large image, sponsor artwork or pattern can use the wraparound area, but essential text should still have a clear place in the visual hierarchy.",
-          "You can include an authorised logo, photograph, names, dates or custom wording. A free digital proof allows you to check the layout before printing. Background removal, image enhancement and lettering assistance can be discussed when preparing the brief."
+          "Use the broader wraparound layout for a repeating brand pattern, a landscape photograph or a design with a clear front and supporting back. The 5mm body and rubber base create a more structured construction."
         ],
         "bullets": []
       },
       {
-        "title": "Confirm the details before you order.",
+        "title": "A useful brief for this style.",
         "paragraphs": [
-          "Material thickness, construction and print layout are listed here to help comparison. For exact dimensions, printable templates and container compatibility, confirm the current official product details with the team. This avoids treating a general size description as a fit guarantee.",
-          "Share your quantity, number of design versions and delivery postcode. Tell the team about any fixed arrival date before ordering. Physical print testing can be arranged for order requirements, with scope and any costs agreed separately."
+          "Consider the presentation of venue merchandise or corporate gifts alongside the holder itself. Decide which artwork should face the recipient when the holder is displayed."
         ],
         "bullets": []
       }
@@ -992,7 +1097,7 @@
       "quality-control"
     ],
     "cta": "standard",
-    "cta_label": "Configure & Buy on Clinkies.com",
+    "cta_label": "Personalise This Style",
     "kind": "product",
     "specs": {
       "Material": "Neoprene",
@@ -1001,37 +1106,38 @@
       "Printing": "Large wraparound custom print area",
       "Fit & dimensions": "Confirm for your intended drink on the official product page."
     },
-    "title": "5mm Standard Stubby Holders | Clinkies",
-    "description": "Clinkies 5mm standard stubby holders use 5mm neoprene for custom printed drink holders. Compare their construction, artwork options and practical uses below, then open the official product page to confirm fit, select options and place your order."
+    "title": "5mm Standard Stubby Holder Construction | Clinkies",
+    "description": "Explore Clinkies 5mm standard neoprene holders: a structured body, rubber base and wraparound artwork for branded merchandise and personal gifts.",
+    "detail_title": "Let your artwork wrap around.",
+    "detail_text": "The printed body is finished as a structured holder with a rubber base. Keep the front-facing detail clear while allowing the background to continue around the print area.",
+    "detail_image": "print-sheet",
+    "detail_caption": "Shared factory process photograph; printed transfer artwork."
   },
   {
     "slug": "products/5mm-overlocked",
     "name": "5mm Overlocked Stubby Holders",
     "h1": "5mm Overlocked Stubby Holders",
-    "intro": "Clinkies 5mm overlocked stubby holders use 5mm neoprene for custom printed drink holders. Compare their construction, artwork options and practical uses below, then open the official product page to confirm fit, select options and place your order.",
+    "intro": "Clinkies manufactures 5mm overlocked neoprene stubby holders with a finished top edge and rubber base. The thicker construction combines custom wraparound artwork with a visible stitched finish for Australian gifts and branded ranges.",
     "image": "overlocked",
     "sections": [
       {
         "title": "A visible stitched edge as part of the finish.",
         "paragraphs": [
-          "Consider this style for club merchandise, brand ranges and gift collections where the top-edge finish is a design consideration. The overlocked construction pairs thick neoprene with a rubber base.",
-          "These are suggested uses, not a list of customers or a promise of suitability for every container. If your drinks, gift packaging or distribution method impose a specific requirement, check it before selecting a quantity."
+          "Consider this style for club merchandise, brand ranges and gift collections where the top-edge finish is a design consideration. The overlocked construction pairs thick neoprene with a rubber base."
         ],
         "bullets": []
       },
       {
-        "title": "Prepare artwork for this construction.",
+        "title": "The edge is part of the design.",
         "paragraphs": [
-          "Give the printed artwork room around the finishing edge. If lettering or a logo approaches the rim, ask the team to review the placement. A clean layout should make sense with the stitching rather than competing with it.",
-          "You can include an authorised logo, photograph, names, dates or custom wording. A free digital proof allows you to check the layout before printing. Background removal, image enhancement and lettering assistance can be discussed when preparing the brief."
+          "The overlocked top edge is a visible construction detail. Keep faces, fine lettering and key logo elements clear of the rim so that printing and stitching work together."
         ],
         "bullets": []
       },
       {
-        "title": "Confirm the details before you order.",
+        "title": "A useful brief for this style.",
         "paragraphs": [
-          "Material thickness, construction and print layout are listed here to help comparison. For exact dimensions, printable templates and container compatibility, confirm the current official product details with the team. This avoids treating a general size description as a fit guarantee.",
-          "Share your quantity, number of design versions and delivery postcode. Tell the team about any fixed arrival date before ordering. Physical print testing can be arranged for order requirements, with scope and any costs agreed separately."
+          "For club or retail ranges, settle the position of sponsor logos before approval and retain the approved design for future orders. Confirm any changes to artwork or style on each new run."
         ],
         "bullets": []
       }
@@ -1061,7 +1167,7 @@
       "quality-control"
     ],
     "cta": "overlocked",
-    "cta_label": "Configure & Buy on Clinkies.com",
+    "cta_label": "Personalise This Style",
     "kind": "product",
     "specs": {
       "Material": "Neoprene",
@@ -1070,14 +1176,18 @@
       "Printing": "Full-colour wraparound artwork",
       "Fit & dimensions": "Confirm for your intended drink on the official product page."
     },
-    "title": "5mm Overlocked Stubby Holders | Clinkies",
-    "description": "Clinkies 5mm overlocked stubby holders use 5mm neoprene for custom printed drink holders. Compare their construction, artwork options and practical uses below, then open the official product page to confirm fit, select options and place your order."
+    "title": "5mm Overlocked Stubby Holder Finish | Clinkies",
+    "description": "Discover Clinkies 5mm overlocked neoprene holders, with a finished top edge, rubber base and custom wraparound artwork. Compare styles and plan your design.",
+    "detail_title": "Plan the print around the finish.",
+    "detail_text": "Sewing and finishing form a visible part of this style. Leave fine artwork and lettering clear of the top edge so the overlocked finish complements the printed design.",
+    "detail_image": "sewing",
+    "detail_caption": "Shared factory process photograph; sewing and finishing."
   },
   {
     "slug": "occasions/birthdays",
     "name": "Birthdays",
     "h1": "Birthday stubby holders with a personal twist.",
-    "intro": "Custom birthday stubby holders bring names, milestone ages, dates and photographs into a useful party keepsake. Clinkies offers personalised neoprene styles for celebrations across Australia; explore a design approach here before choosing from the official birthday collection.",
+    "intro": "Custom birthday stubby holders bring names, milestone ages, dates and photographs into a useful party keepsake. Clinkies combines personalised artwork with own-factory neoprene printing for Australian celebrations and gifts.",
     "image": "birthday",
     "sections": [
       {
@@ -1097,10 +1207,9 @@
         "bullets": []
       },
       {
-        "title": "Prepare a brief and a realistic schedule.",
+        "title": "A proof worth checking twice.",
         "paragraphs": [
-          "Send your exact wording, original images, preferred holder style and quantity. Add the delivery postcode and the date the order is needed. If different names or versions are required, explain that clearly before artwork is prepared.",
-          "Review the digital proof for spelling, dates, image crop and placement. If you need a physical print test, discuss its timing and any costs in advance. Production and delivery estimates are confirmed for the actual order; an event date is not automatically guaranteed."
+          "Check the age, the spelling of any nickname and whether the date is part of the design. For a surprise gift, appoint one person to approve the final layout and arrange delivery away from the recipient."
         ],
         "bullets": []
       }
@@ -1132,14 +1241,14 @@
     "cta": "birthday",
     "cta_label": "Shop Birthdays Designs",
     "kind": "occasion",
-    "title": "Birthdays | Clinkies",
-    "description": "Custom birthday stubby holders bring names, milestone ages, dates and photographs into a useful party keepsake. Clinkies offers personalised neoprene styles for celebrations across Australia; explore a design approach here before choosing from the official birthday collection."
+    "title": "Birthdays Stubby Holder Design Guide | Clinkies",
+    "description": "Plan birthday stubby holders with Clinkies: milestone wording, photo-led designs, gift-pack constructions and artwork checks for your celebration."
   },
   {
     "slug": "occasions/hens-bucks",
     "name": "Hens & Bucks Parties",
     "h1": "A holder for the whole party crew.",
-    "intro": "Clinkies hens and bucks stubby holders can carry the party name, date, destination and individual nicknames. Plan a coordinated neoprene favour for your group, compare suitable styles and browse the official hens and bucks collection when you are ready to order.",
+    "intro": "Clinkies hens and bucks stubby holders can carry the party name, date, destination and individual nicknames. Clinkies combines personalised artwork with own-factory neoprene printing for Australian celebrations and gifts.",
     "image": "hens-bucks",
     "sections": [
       {
@@ -1159,10 +1268,9 @@
         "bullets": []
       },
       {
-        "title": "Prepare a brief and a realistic schedule.",
+        "title": "One crew, clearly labelled versions.",
         "paragraphs": [
-          "Send your exact wording, original images, preferred holder style and quantity. Add the delivery postcode and the date the order is needed. If different names or versions are required, explain that clearly before artwork is prepared.",
-          "Review the digital proof for spelling, dates, image crop and placement. If you need a physical print test, discuss its timing and any costs in advance. Production and delivery estimates are confirmed for the actual order; an event date is not automatically guaranteed."
+          "If the couple, wedding party and guests need different holders, provide a list grouped by design. Check each version in the proof, including nicknames and the event destination, before approving the run."
         ],
         "bullets": []
       }
@@ -1194,14 +1302,14 @@
     "cta": "hens-bucks",
     "cta_label": "Shop Hens & Bucks Parties Designs",
     "kind": "occasion",
-    "title": "Hens & Bucks Parties | Clinkies",
-    "description": "Clinkies hens and bucks stubby holders can carry the party name, date, destination and individual nicknames. Plan a coordinated neoprene favour for your group, compare suitable styles and browse the official hens and bucks collection when you are ready to order."
+    "title": "Hens & Bucks Parties Stubby Holder Design Guide | Clinkies",
+    "description": "Plan Clinkies hens and bucks party holders with group photos, names and itinerary-friendly designs. Compare flat-packing styles and personalised versions."
   },
   {
     "slug": "occasions/sporting-clubs",
     "name": "Sporting Clubs",
     "h1": "Club colours. Team names. Shared memories.",
-    "intro": "Clinkies makes custom neoprene stubby holders for sporting clubs, team celebrations and club merchandise. Plan club colours, authorised sponsor artwork and season details, then use the official sports collection or a business quote to organise your order.",
+    "intro": "Clinkies makes custom neoprene stubby holders for sporting clubs, team celebrations and club merchandise. Clinkies combines personalised artwork with own-factory neoprene printing for Australian celebrations and gifts.",
     "image": "sport",
     "sections": [
       {
@@ -1221,10 +1329,9 @@
         "bullets": []
       },
       {
-        "title": "Prepare a brief and a realistic schedule.",
+        "title": "Prepare the next season as well.",
         "paragraphs": [
-          "Send your exact wording, original images, preferred holder style and quantity. Add the delivery postcode and the date the order is needed. If different names or versions are required, explain that clearly before artwork is prepared.",
-          "Review the digital proof for spelling, dates, image crop and placement. If you need a physical print test, discuss its timing and any costs in advance. Production and delivery estimates are confirmed for the actual order; an event date is not automatically guaranteed."
+          "Keep a clean version of the club artwork and a separate list of sponsor changes. Before repeating an order, check season dates, committee contacts and sponsor permissions instead of assuming last year’s design is still current."
         ],
         "bullets": []
       }
@@ -1256,14 +1363,14 @@
     "cta": "sport",
     "cta_label": "Shop Sporting Clubs Designs",
     "kind": "occasion",
-    "title": "Sporting Clubs | Clinkies",
-    "description": "Clinkies makes custom neoprene stubby holders for sporting clubs, team celebrations and club merchandise. Plan club colours, authorised sponsor artwork and season details, then use the official sports collection or a business quote to organise your order."
+    "title": "Sporting Clubs Stubby Holder Design Guide | Clinkies",
+    "description": "Prepare sporting club merchandise with Clinkies. Plan authorised club and sponsor logos, team names, seasonal versions and repeat-order artwork."
   },
   {
     "slug": "occasions/pet-lovers",
     "name": "Pet Lovers",
     "h1": "Your favourite face, on a keepsake.",
-    "intro": "Clinkies pet-themed stubby holders can feature a much-loved animal’s photograph, name or illustrated design. Prepare a clear image and a personal brief, explore suitable neoprene styles and continue to the official pet collection to choose your product.",
+    "intro": "Clinkies pet-themed stubby holders can feature a much-loved animal’s photograph, name or illustrated design. Clinkies combines personalised artwork with own-factory neoprene printing for Australian celebrations and gifts.",
     "image": "pets",
     "sections": [
       {
@@ -1283,10 +1390,9 @@
         "bullets": []
       },
       {
-        "title": "Prepare a brief and a realistic schedule.",
+        "title": "Check the portrait in the proof.",
         "paragraphs": [
-          "Send your exact wording, original images, preferred holder style and quantity. Add the delivery postcode and the date the order is needed. If different names or versions are required, explain that clearly before artwork is prepared.",
-          "Review the digital proof for spelling, dates, image crop and placement. If you need a physical print test, discuss its timing and any costs in advance. Production and delivery estimates are confirmed for the actual order; an event date is not automatically guaranteed."
+          "Review the eyes, ears and outline after background removal. A full-resolution photograph gives more room to crop than an image saved from social media. If a name is included, choose a position that leaves the pet’s face clear."
         ],
         "bullets": []
       }
@@ -1318,14 +1424,14 @@
     "cta": "pets",
     "cta_label": "Shop Pet Lovers Designs",
     "kind": "occasion",
-    "title": "Pet Lovers | Clinkies",
-    "description": "Clinkies pet-themed stubby holders can feature a much-loved animal’s photograph, name or illustrated design. Prepare a clear image and a personal brief, explore suitable neoprene styles and continue to the official pet collection to choose your product."
+    "title": "Pet Lovers Stubby Holder Design Guide | Clinkies",
+    "description": "Turn a favourite pet photo into Clinkies stubby holder artwork. Learn about image selection, background removal, portrait placement and gift details."
   },
   {
     "slug": "occasions/funny-face",
     "name": "Funny Face",
     "h1": "A familiar face. A less ordinary favour.",
-    "intro": "Funny face stubby holders use a personal photograph as the centre of a playful design. Clinkies can help prepare the image for neoprene printing; choose a clear photo, plan the crop and browse the official funny face collection for your occasion.",
+    "intro": "Funny face stubby holders use a personal photograph as the centre of a playful design. Clinkies combines personalised artwork with own-factory neoprene printing for Australian celebrations and gifts.",
     "image": "funny-face",
     "sections": [
       {
@@ -1345,10 +1451,9 @@
         "bullets": []
       },
       {
-        "title": "Prepare a brief and a realistic schedule.",
+        "title": "Make the joke readable in print.",
         "paragraphs": [
-          "Send your exact wording, original images, preferred holder style and quantity. Add the delivery postcode and the date the order is needed. If different names or versions are required, explain that clearly before artwork is prepared.",
-          "Review the digital proof for spelling, dates, image crop and placement. If you need a physical print test, discuss its timing and any costs in advance. Production and delivery estimates are confirmed for the actual order; an event date is not automatically guaranteed."
+          "Check that the face remains recognisable at holder size. Repeated cut-outs work best with room between them; a short line of wording can support the joke without covering the subject. Use a photo you have permission to reproduce."
         ],
         "bullets": []
       }
@@ -1380,14 +1485,14 @@
     "cta": "funny-face",
     "cta_label": "Shop Funny Face Designs",
     "kind": "occasion",
-    "title": "Funny Face | Clinkies",
-    "description": "Funny face stubby holders use a personal photograph as the centre of a playful design. Clinkies can help prepare the image for neoprene printing; choose a clear photo, plan the crop and browse the official funny face collection for your occasion."
+    "title": "Funny Face Stubby Holder Design Guide | Clinkies",
+    "description": "Plan a funny face stubby holder with Clinkies: choose a clear photo, simplify the crop and check personalised wording before your artwork goes to print."
   },
   {
     "slug": "occasions/hand-drawn",
     "name": "Hand Drawn",
     "h1": "A personal moment, interpreted in artwork.",
-    "intro": "Clinkies hand-drawn style stubby holders turn a personal brief into an illustration-led keepsake. Explore how to choose reference photographs, check the important details and pair the artwork with a neoprene holder before browsing the official illustrated collection.",
+    "intro": "Clinkies hand-drawn style stubby holders turn a personal brief into an illustration-led keepsake. Clinkies combines personalised artwork with own-factory neoprene printing for Australian celebrations and gifts.",
     "image": "hand-drawn",
     "sections": [
       {
@@ -1407,10 +1512,9 @@
         "bullets": []
       },
       {
-        "title": "Prepare a brief and a realistic schedule.",
+        "title": "Review the interpretation, not just the spelling.",
         "paragraphs": [
-          "Send your exact wording, original images, preferred holder style and quantity. Add the delivery postcode and the date the order is needed. If different names or versions are required, explain that clearly before artwork is prepared.",
-          "Review the digital proof for spelling, dates, image crop and placement. If you need a physical print test, discuss its timing and any costs in advance. Production and delivery estimates are confirmed for the actual order; an event date is not automatically guaranteed."
+          "An illustration simplifies a photograph. Review the people, pets, clothing and other details you asked to keep, then check how the drawing sits with names or a date. Discuss unusually detailed artwork before work begins."
         ],
         "bullets": []
       }
@@ -1442,14 +1546,14 @@
     "cta": "hand-drawn",
     "cta_label": "Shop Hand Drawn Designs",
     "kind": "occasion",
-    "title": "Hand Drawn | Clinkies",
-    "description": "Clinkies hand-drawn style stubby holders turn a personal brief into an illustration-led keepsake. Explore how to choose reference photographs, check the important details and pair the artwork with a neoprene holder before browsing the official illustrated collection."
+    "title": "Hand Drawn Stubby Holder Design Guide | Clinkies",
+    "description": "Prepare a hand-drawn stubby holder design with Clinkies. Choose useful reference photos, plan illustrated details and review your digital artwork proof."
   },
   {
     "slug": "occasions/baby-shower",
     "name": "Baby Shower",
     "h1": "A little celebration. A lasting thank-you.",
-    "intro": "Clinkies baby shower stubby holders combine names, event details and a coordinated design in a reusable neoprene favour. Plan the message and colour direction, compare suitable styles and choose a design from the official baby shower collection.",
+    "intro": "Clinkies baby shower stubby holders combine names, event details and a coordinated design in a reusable neoprene favour. Clinkies combines personalised artwork with own-factory neoprene printing for Australian celebrations and gifts.",
     "image": "baby-shower",
     "sections": [
       {
@@ -1469,10 +1573,9 @@
         "bullets": []
       },
       {
-        "title": "Prepare a brief and a realistic schedule.",
+        "title": "A thoughtful date and wording check.",
         "paragraphs": [
-          "Send your exact wording, original images, preferred holder style and quantity. Add the delivery postcode and the date the order is needed. If different names or versions are required, explain that clearly before artwork is prepared.",
-          "Review the digital proof for spelling, dates, image crop and placement. If you need a physical print test, discuss its timing and any costs in advance. Production and delivery estimates are confirmed for the actual order; an event date is not automatically guaranteed."
+          "Decide whether the design celebrates the shower date or a broader family moment. If a name or expected date is not public, choose a neutral thank-you instead. Check every version before the artwork is approved."
         ],
         "bullets": []
       }
@@ -1504,7 +1607,7 @@
     "cta": "baby-shower",
     "cta_label": "Shop Baby Shower Designs",
     "kind": "occasion",
-    "title": "Baby Shower | Clinkies",
-    "description": "Clinkies baby shower stubby holders combine names, event details and a coordinated design in a reusable neoprene favour. Plan the message and colour direction, compare suitable styles and choose a design from the official baby shower collection."
+    "title": "Baby Shower Stubby Holder Design Guide | Clinkies",
+    "description": "Plan Clinkies baby shower favours with a coordinated colour palette, personal wording and a holder construction suited to your chosen drinks."
   }
 ]

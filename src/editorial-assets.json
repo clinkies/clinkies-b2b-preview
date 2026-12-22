@@ -1,0 +1,170 @@
+{
+  "wedding": {
+    "file": "clinkies-wedding-stubby-holders.webp",
+    "small": "clinkies-wedding-stubby-holders-480.webp",
+    "width": 1000,
+    "height": 1000,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "business": {
+    "file": "clinkies-business-stubby-holders.webp",
+    "small": "clinkies-business-stubby-holders-480.webp",
+    "width": 1000,
+    "height": 1000,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "birthday": {
+    "file": "clinkies-birthday-stubby-holders.webp",
+    "small": "clinkies-birthday-stubby-holders-480.webp",
+    "width": 1000,
+    "height": 1000,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "hens-bucks": {
+    "file": "clinkies-hens-bucks-stubby-holders.webp",
+    "small": "clinkies-hens-bucks-stubby-holders-480.webp",
+    "width": 900,
+    "height": 900,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "sport": {
+    "file": "clinkies-sport-stubby-holders.webp",
+    "small": "clinkies-sport-stubby-holders-480.webp",
+    "width": 1000,
+    "height": 1000,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "pets": {
+    "file": "clinkies-pets-stubby-holders.webp",
+    "small": "clinkies-pets-stubby-holders-480.webp",
+    "width": 1000,
+    "height": 1000,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "funny-face": {
+    "file": "clinkies-funny-face-stubby-holders.webp",
+    "small": "clinkies-funny-face-stubby-holders-480.webp",
+    "width": 900,
+    "height": 900,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "hand-drawn": {
+    "file": "clinkies-hand-drawn-stubby-holders.webp",
+    "small": "clinkies-hand-drawn-stubby-holders-480.webp",
+    "width": 1000,
+    "height": 1000,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "baby-shower": {
+    "file": "clinkies-baby-shower-stubby-holders.webp",
+    "small": "clinkies-baby-shower-stubby-holders-480.webp",
+    "width": 900,
+    "height": 900,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "foldable": {
+    "file": "clinkies-foldable-stubby-holders.webp",
+    "small": "clinkies-foldable-stubby-holders-480.webp",
+    "width": 1000,
+    "height": 1000,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "stitched": {
+    "file": "clinkies-stitched-stubby-holders.webp",
+    "small": "clinkies-stitched-stubby-holders-480.webp",
+    "width": 750,
+    "height": 1000,
+    "small_width": 360,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "slim": {
+    "file": "clinkies-slim-stubby-holders.webp",
+    "small": "clinkies-slim-stubby-holders-480.webp",
+    "width": 1024,
+    "height": 1024,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "standard": {
+    "file": "clinkies-standard-stubby-holders.webp",
+    "small": "clinkies-standard-stubby-holders-480.webp",
+    "width": 1000,
+    "height": 1000,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "overlocked": {
+    "file": "clinkies-overlocked-stubby-holders.webp",
+    "small": "clinkies-overlocked-stubby-holders-480.webp",
+    "width": 1000,
+    "height": 1000,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "sewing": {
+    "file": "clinkies-sewing-stubby-holders.webp",
+    "small": "clinkies-sewing-stubby-holders-480.webp",
+    "width": 960,
+    "height": 1200,
+    "small_width": 384,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "printing": {
+    "file": "clinkies-printing-stubby-holders.webp",
+    "small": "clinkies-printing-stubby-holders-480.webp",
+    "width": 960,
+    "height": 1200,
+    "small_width": 384,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "heat-press": {
+    "file": "clinkies-heat-press-stubby-holders.webp",
+    "small": "clinkies-heat-press-stubby-holders-480.webp",
+    "width": 1200,
+    "height": 666,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "print-sheet": {
+    "file": "clinkies-print-sheet-stubby-holders.webp",
+    "small": "clinkies-print-sheet-stubby-holders-480.webp",
+    "width": 1200,
+    "height": 657,
+    "small_width": 480,
+    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+  },
+  "wedding-display": {
+    "file": "clinkies-wedding-display-stubby-holders.webp",
+    "small": "clinkies-wedding-display-stubby-holders-480.webp",
+    "width": 1200,
+    "height": 1200,
+    "small_width": 480,
+    "source": "https://clinkies.com/wp-content/uploads/2026/08/Personalised_Wedding_Stubby_Holders_Outdoor_Favour_Display.webp"
+  },
+  "customer-wedding": {
+    "file": "clinkies-customer-wedding-stubby-holders.webp",
+    "small": "clinkies-customer-wedding-stubby-holders-480.webp",
+    "width": 640,
+    "height": 640,
+    "small_width": 480,
+    "source": "https://clinkies.com/wp-content/uploads/2026/08/38e18caa-d999-4f9b-89e7-8da6bca86474_01.png"
+  },
+  "customer-overlocked": {
+    "file": "clinkies-customer-overlocked-stubby-holders.webp",
+    "small": "clinkies-customer-overlocked-stubby-holders-480.webp",
+    "width": 1024,
+    "height": 768,
+    "small_width": 480,
+    "source": "https://clinkies.com/wp-content/uploads/2026/08/1bff10ae-e40f-4ec3-96d9-fb5dc97b0511_01.jpeg"
+  }
+}

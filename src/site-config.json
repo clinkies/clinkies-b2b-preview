@@ -26,6 +26,187 @@
     "funny-face": "https://clinkies.com/collections/funny-face-stubby-holders/",
     "hand-drawn": "https://clinkies.com/collections/hand-drawn-stubby-holders/",
     "baby-shower": "https://clinkies.com/collections/baby-shower-stubby-holders/",
-    "making-source": "https://clinkies.com/how-custom-stubby-holders-are-made/"
+    "making-source": "https://clinkies.com/how-custom-stubby-holders-are-made/",
+    "artwork-templates": "https://clinkies.com/download-artwork-template/",
+    "official-faq": "https://clinkies.com/faq/",
+    "blog": "https://clinkies.com/blog/"
+  },
+  "preview": true,
+  "indexing": {
+    "": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/",
+      "review": "Keep noindex pending brand/support content review and a deliberate cross-domain indexing decision. Self-canonical is provisional, not indexing approval.",
+      "keyword_focus": "custom stubby holder manufacturing & design"
+    },
+    "wholesale-manufacturing": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/wholesale-manufacturing/",
+      "review": "Manufacturing/design priority candidate, not approved: review factual evidence, content depth and overlap with existing .com manufacturing articles before opening indexing.",
+      "keyword_focus": "wholesale stubby holder manufacturing"
+    },
+    "business-stubby-holders": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/business-stubby-holders/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "business & corporate events design and construction guide"
+    },
+    "wedding-stubby-holders": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/wedding-stubby-holders/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "wedding stubby holders design and construction guide"
+    },
+    "design-customisation": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/design-customisation/",
+      "review": "Manufacturing/design priority candidate, not approved: review factual evidence, content depth and overlap with existing .com manufacturing articles before opening indexing.",
+      "keyword_focus": "stubby holder artwork preparation"
+    },
+    "our-factory": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/our-factory/",
+      "review": "Manufacturing/design priority candidate, not approved: review factual evidence, content depth and overlap with existing .com manufacturing articles before opening indexing.",
+      "keyword_focus": "stubby holder factory"
+    },
+    "manufacturing-process": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/manufacturing-process/",
+      "review": "Manufacturing/design priority candidate, not approved: review factual evidence, content depth and overlap with existing .com manufacturing articles before opening indexing.",
+      "keyword_focus": "neoprene stubby holder production process"
+    },
+    "quality-control": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/quality-control/",
+      "review": "Manufacturing/design priority candidate, not approved: review factual evidence, content depth and overlap with existing .com manufacturing articles before opening indexing.",
+      "keyword_focus": "stubby holder print testing and quality control"
+    },
+    "products": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/products/",
+      "review": "Keep noindex pending brand/support content review and a deliberate cross-domain indexing decision. Self-canonical is provisional, not indexing approval.",
+      "keyword_focus": "products design and construction guide"
+    },
+    "pricing": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/pricing/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "pricing design and construction guide"
+    },
+    "about": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/about/",
+      "review": "Keep noindex pending brand/support content review and a deliberate cross-domain indexing decision. Self-canonical is provisional, not indexing approval.",
+      "keyword_focus": "about us design and construction guide"
+    },
+    "faq": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/faq/",
+      "review": "Keep noindex pending brand/support content review and a deliberate cross-domain indexing decision. Self-canonical is provisional, not indexing approval.",
+      "keyword_focus": "faq design and construction guide"
+    },
+    "contact": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/contact/",
+      "review": "Keep noindex pending brand/support content review and a deliberate cross-domain indexing decision. Self-canonical is provisional, not indexing approval.",
+      "keyword_focus": "contact design and construction guide"
+    },
+    "products/3mm-foldable": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/products/3mm-foldable/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "3mm foldable stubby holders design and construction guide"
+    },
+    "products/3mm-fully-stitched": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/products/3mm-fully-stitched/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "3mm fully stitched stubby holders design and construction guide"
+    },
+    "products/3mm-slim": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/products/3mm-slim/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "3mm slim stubby holders design and construction guide"
+    },
+    "products/5mm-standard": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/products/5mm-standard/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "5mm standard stubby holders design and construction guide"
+    },
+    "products/5mm-overlocked": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/products/5mm-overlocked/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "5mm overlocked stubby holders design and construction guide"
+    },
+    "occasions/birthdays": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/occasions/birthdays/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "birthdays design and construction guide"
+    },
+    "occasions/hens-bucks": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/occasions/hens-bucks/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "hens & bucks parties design and construction guide"
+    },
+    "occasions/sporting-clubs": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/occasions/sporting-clubs/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "sporting clubs design and construction guide"
+    },
+    "occasions/pet-lovers": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/occasions/pet-lovers/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "pet lovers design and construction guide"
+    },
+    "occasions/funny-face": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/occasions/funny-face/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "funny face design and construction guide"
+    },
+    "occasions/hand-drawn": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/occasions/hand-drawn/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "hand drawn design and construction guide"
+    },
+    "occasions/baby-shower": {
+      "approved": false,
+      "verified_200": false,
+      "canonical": "https://clinkies.com.au/occasions/baby-shower/",
+      "review": "Keep noindex: overlaps transactional .com subjects. Before indexing, assess unique construction/artwork guidance against the matching shop page; consolidate or use a cross-domain canonical if substantially duplicated.",
+      "keyword_focus": "baby shower design and construction guide"
+    }
   }
 }

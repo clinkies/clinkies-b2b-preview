@@ -45,3 +45,31 @@ All downloaded from official Clinkies collections, resized to at most 1000 px an
 - `assets/pets.webp`: [https://clinkies.com/collections/pets-lover-stubby-holders/](https://clinkies.com/collections/pets-lover-stubby-holders/) · [original image](https://clinkies.com/wp-content/uploads/2026/08/pets-lover-custom-stubby-holder0114-1-1.png) · 1000 × 1000.
 - `assets/sport.webp`: [https://clinkies.com/collections/sports-stubby-holders/](https://clinkies.com/collections/sports-stubby-holders/) · [original image](https://clinkies.com/wp-content/uploads/2026/08/2cfd95c0-a6d0-4af1-9109-00d60974b2f2.webp) · 1000 × 1000.
 - `assets/baby-shower.webp`: [https://clinkies.com/collections/baby-shower-stubby-holders/](https://clinkies.com/collections/baby-shower-stubby-holders/) · [original image](https://clinkies.com/wp-content/uploads/2026/08/personalised-baby-shower-stubby-holders-design-bs001.webp) · 900 × 900.
+
+## Editorial redesign assets — 22 December 2026
+
+Responsive WebP variants are defined in `src/editorial-assets.json`. Existing source photos are retained; small variants are 480px and larger variants are at most1200px. No competitor or AI factory images were used.
+
+- wedding: Existing Clinkies project asset; see ASSET-SOURCES.md
+- business: Existing Clinkies project asset; see ASSET-SOURCES.md
+- birthday: Existing Clinkies project asset; see ASSET-SOURCES.md
+- hens-bucks: Existing Clinkies project asset; see ASSET-SOURCES.md
+- sport: Existing Clinkies project asset; see ASSET-SOURCES.md
+- pets: Existing Clinkies project asset; see ASSET-SOURCES.md
+- funny-face: Existing Clinkies project asset; see ASSET-SOURCES.md
+- hand-drawn: Existing Clinkies project asset; see ASSET-SOURCES.md
+- baby-shower: Existing Clinkies project asset; see ASSET-SOURCES.md
+- foldable: Existing Clinkies project asset; see ASSET-SOURCES.md
+- stitched: Existing Clinkies project asset; see ASSET-SOURCES.md
+- slim: Existing Clinkies project asset; see ASSET-SOURCES.md
+- standard: Existing Clinkies project asset; see ASSET-SOURCES.md
+- overlocked: Existing Clinkies project asset; see ASSET-SOURCES.md
+- sewing: Existing Clinkies project asset; see ASSET-SOURCES.md
+- printing: Existing Clinkies project asset; see ASSET-SOURCES.md
+- heat-press: Existing Clinkies project asset; see ASSET-SOURCES.md
+- print-sheet: Existing Clinkies project asset; see ASSET-SOURCES.md
+- wedding-display: https://clinkies.com/wp-content/uploads/2026/08/Personalised_Wedding_Stubby_Holders_Outdoor_Favour_Display.webp
+- customer-wedding: https://clinkies.com/wp-content/uploads/2026/08/38e18caa-d999-4f9b-89e7-8da6bca86474_01.png
+- customer-overlocked: https://clinkies.com/wp-content/uploads/2026/08/1bff10ae-e40f-4ec3-96d9-fb5dc97b0511_01.jpeg
+
+Public customer photographs remain source-labelled; no unpublished client brief or product dimension is inferred from them. Three short review excerpts and their dates are recorded in `src/homepage-evidence.json`; no aggregate rating or review count is claimed. Self-hosted Cormorant Garamond and Inter use their included OFL licences in `assets/fonts/`.

@@ -9,13 +9,19 @@ Python 3 standard library only; no npm dependencies or framework.
 ```sh
 python3 scripts/build.py
 python3 scripts/check_site.py
+python3 scripts/check_home_redesign.py
+python3 scripts/check_editorial_site.py
 python3 -m http.server 8765
 ```
 
 - `src/content.json`: editable, original page copy, FAQs, recommendations and page metadata.
 - `src/site-config.json`: **single source of truth for every external link**, domain, language and preview robots setting. Change a link here, then rebuild. Generated HTML contains working links without JavaScript.
 - `src/wholesale.html`: preserved original manufacturing-page main content. External links use `{{external:key}}` placeholders resolved by the builder.
-- `scripts/build.py`: shared header, navigation, breadcrumbs, cards, FAQs, related pages and footer. Edit a shared component once and rebuild all pages.
+- `scripts/build.py`: shared header, navigation, breadcrumbs and footer.
+- `scripts/editorial_home.py`, `scripts/editorial_pages.py`: shared homepage/page components, style comparisons, FAQs and JSON-LD/OG/canonical metadata.
+- `editorial.css`, `editorial-pages.css`: approved warm ivory, beige and charcoal design system and responsive layouts.
+- `src/editorial-assets.json`: official photo provenance, responsive variants and dimensions.
+- `assets/fonts/`: self-hosted Cormorant Garamond and Inter with OFL licences.
 - `styles.css`: original manufacturing design, retained.
 - `brand.css`: shared multi-page additions, with scoped classes to preserve the original design.
 - `src/asset-dimensions.json`: intrinsic dimensions for local WebP assets.
@@ -26,7 +32,7 @@ Do not edit generated page HTML directly: a rebuild replaces it. Preserve `CNAME
 
 ## Preview and publishing
 
-Every page is `noindex, nofollow`. Do not remove this across the site without a page-by-page content, intent and search-value review. Weddings and corporate events reuse the main wedding and business pages, avoiding duplicate scenario pages.
+Every page is `noindex, nofollow`. `preview: true` and individual `indexing[slug].approved: false` in the central config keep previews closed. Self-canonicals are provisional. `sitemap.xml` is empty during preview; future entries require preview off, page approval, verified 200 and a self-canonical. This change does not approve any page for indexing. Do not remove this across the site without a page-by-page content, intent and search-value review. Weddings and corporate events reuse the main wedding and business pages, avoiding duplicate scenario pages.
 
 GitHub is the code repository and prototype environment. Before commercial launch, deploy the generated static files to a commercial static host (for example Cloudflare Pages or Netlify), verify all URLs and TLS, then change DNS. Keep CNAME/DNS changes separate from this content update. No DNS changes are part of this build.
 

@@ -1,0 +1,23 @@
+{
+  "reviews": [
+    {
+      "quote": "Awesome service, top shelf quality product.",
+      "author": "Alistair",
+      "date": "17 December 2026"
+    },
+    {
+      "quote": "Excellent product with great printing and ready quickly.",
+      "author": "N Courtman-Kalms",
+      "date": "17 October 2026"
+    },
+    {
+      "quote": "Great product",
+      "author": "Nathan Jones",
+      "date": "2 August 2026"
+    }
+  ],
+  "review_source": "https://clinkies.com/reviews/",
+  "verified_date": "2026-12-22",
+  "review_note": "Short verbatim excerpts. No star rating or total count reproduced. Full review page is linked.",
+  "project_note": "Public customer images from Clinkies reviews. Do not infer client briefs, unseen product specifications or endorsement of other brands."
+}
