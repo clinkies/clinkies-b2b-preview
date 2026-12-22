@@ -1,39 +1,28 @@
-'use strict';
-
-// Change this URL once when the permanent wholesale enquiry page is live.
-const SITE_CONFIG = Object.freeze({
-  quoteUrl: 'https://clinkies.com/quote-custom-business-stubby-holders/'
+// Navigation enhances native, keyboard-accessible links and disclosure elements.
+document.documentElement.classList.add('js');
+const toggle = document.querySelector('.brand-menu-toggle');
+const nav = document.querySelector('.brand-nav');
+function closeMenu() { toggle?.setAttribute('aria-expanded', 'false'); nav?.classList.remove('is-open'); }
+toggle?.addEventListener('click', () => {
+  const open = toggle.getAttribute('aria-expanded') !== 'true';
+  toggle.setAttribute('aria-expanded', String(open));
+  nav.classList.toggle('is-open', open);
 });
-
-document.querySelectorAll('[data-quote]').forEach((link) => {
-  link.href = SITE_CONFIG.quoteUrl;
+document.addEventListener('click', event => {
+  document.querySelectorAll('.nav-group[open]').forEach(group => {
+    if (!group.contains(event.target)) group.removeAttribute('open');
+  });
+  if (!event.target.closest('.brand-header')) closeMenu();
 });
-
-const menuToggle = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('#primary-navigation');
-if (menuToggle && navigation) {
-  document.documentElement.classList.add('js');
-  menuToggle.hidden = false;
-  const closeMenu = () => {
-    menuToggle.setAttribute('aria-expanded', 'false');
-    navigation.classList.remove('is-open');
-  };
-  menuToggle.addEventListener('click', () => {
-    const expanded = menuToggle.getAttribute('aria-expanded') !== 'true';
-    menuToggle.setAttribute('aria-expanded', String(expanded));
-    navigation.classList.toggle('is-open', expanded);
-  });
-  navigation.querySelectorAll('a').forEach((link) => link.addEventListener('click', closeMenu));
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
-      closeMenu();
-      menuToggle.focus();
-    }
-  });
-  document.addEventListener('click', (event) => {
-    if (!event.target.closest('.header-inner')) closeMenu();
-  });
-  window.matchMedia('(min-width: 1001px)').addEventListener('change', closeMenu);
-}
-
-document.querySelector('#year').textContent = String(new Date().getFullYear());
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    const menuWasOpen = toggle?.getAttribute('aria-expanded') === 'true';
+    document.querySelectorAll('.nav-group[open]').forEach(group => {
+      if (group.contains(document.activeElement)) group.querySelector('summary')?.focus();
+      group.removeAttribute('open');
+    });
+    closeMenu();
+    if (menuWasOpen) toggle?.focus();
+  }
+});
+nav?.addEventListener('click', event => { if (event.target.closest('a')) closeMenu(); });

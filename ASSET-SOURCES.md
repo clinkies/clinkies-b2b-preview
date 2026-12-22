@@ -30,3 +30,18 @@ Verified visually on 22 December 2026. The brand owner states Clinkies owns its 
 The separate `/how-are-stubby-holders-made/` article references another manufacturer’s public video; that video and its imagery were excluded. No panoramic factory photograph is invented. Manufacturing is represented by the available process and equipment photographs.
 
 QR code on the hero product is part of the existing official product photograph. No new QR code or external tracking has been added.
+
+
+## Multi-page collection assets — verified 22 December 2026
+
+All downloaded from official Clinkies collections, resized to at most 1000 px and saved as WebP. Official mockups remain labelled as product imagery, not customer case studies.
+
+- `assets/wedding.webp`: [https://clinkies.com/collections/wedding-stubby-holders/](https://clinkies.com/collections/wedding-stubby-holders/) · [original image](https://clinkies.com/wp-content/uploads/2026/08/clinkies-wedding-personalised-stubby-holders-design-a0019-01.webp) · 1000 × 1000.
+- `assets/hand-drawn.webp`: [https://clinkies.com/collections/hand-drawn-stubby-holders/](https://clinkies.com/collections/hand-drawn-stubby-holders/) · [original image](https://clinkies.com/wp-content/uploads/2026/08/clinkies-wedding-personalised-stubby-holders-design-a0015-01.webp) · 1000 × 1000.
+- `assets/hens-bucks.webp`: [https://clinkies.com/collections/hens-bucks-parties/](https://clinkies.com/collections/hens-bucks-parties/) · [original image](https://clinkies.com/wp-content/uploads/2026/08/5mm-premium-default-title-design-d015-40676003840303_900x.webp) · 900 × 900.
+- `assets/business.webp`: [https://clinkies.com/collections/corporate-stubby-holders/](https://clinkies.com/collections/corporate-stubby-holders/) · [original image](https://clinkies.com/wp-content/uploads/2026/11/custom-maintenance-stubby-holder-clinkies.webp) · 1000 × 1000.
+- `assets/birthday.webp`: [https://clinkies.com/collections/birthday-stubby-holders/](https://clinkies.com/collections/birthday-stubby-holders/) · [original image](https://clinkies.com/wp-content/uploads/2026/08/2_b4cec511-a461-4f04-8cef-55bb70a88885_1500x.webp) · 1000 × 1000.
+- `assets/funny-face.webp`: [https://clinkies.com/collections/funny-face-stubby-holders/](https://clinkies.com/collections/funny-face-stubby-holders/) · [original image](https://clinkies.com/wp-content/uploads/2026/08/personalised-funny-face-stubby-holders-design-ff001.webp) · 900 × 900.
+- `assets/pets.webp`: [https://clinkies.com/collections/pets-lover-stubby-holders/](https://clinkies.com/collections/pets-lover-stubby-holders/) · [original image](https://clinkies.com/wp-content/uploads/2026/08/pets-lover-custom-stubby-holder0114-1-1.png) · 1000 × 1000.
+- `assets/sport.webp`: [https://clinkies.com/collections/sports-stubby-holders/](https://clinkies.com/collections/sports-stubby-holders/) · [original image](https://clinkies.com/wp-content/uploads/2026/08/2cfd95c0-a6d0-4af1-9109-00d60974b2f2.webp) · 1000 × 1000.
+- `assets/baby-shower.webp`: [https://clinkies.com/collections/baby-shower-stubby-holders/](https://clinkies.com/collections/baby-shower-stubby-holders/) · [original image](https://clinkies.com/wp-content/uploads/2026/08/personalised-baby-shower-stubby-holders-design-bs001.webp) · 900 × 900.

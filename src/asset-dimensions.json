@@ -1,0 +1,82 @@
+{
+  "baby-shower": {
+    "width": 900,
+    "height": 900
+  },
+  "hero": {
+    "width": 1254,
+    "height": 1254
+  },
+  "standard": {
+    "width": 1000,
+    "height": 1000
+  },
+  "hens-bucks": {
+    "width": 900,
+    "height": 900
+  },
+  "wedding": {
+    "width": 1000,
+    "height": 1000
+  },
+  "hand-drawn": {
+    "width": 1000,
+    "height": 1000
+  },
+  "pets": {
+    "width": 1000,
+    "height": 1000
+  },
+  "print-sheet": {
+    "width": 1500,
+    "height": 821
+  },
+  "sewing": {
+    "width": 1122,
+    "height": 1402
+  },
+  "printing": {
+    "width": 1122,
+    "height": 1402
+  },
+  "logo": {
+    "width": 1500,
+    "height": 652
+  },
+  "foldable": {
+    "width": 1000,
+    "height": 1000
+  },
+  "sport": {
+    "width": 1000,
+    "height": 1000
+  },
+  "funny-face": {
+    "width": 900,
+    "height": 900
+  },
+  "overlocked": {
+    "width": 1000,
+    "height": 1000
+  },
+  "stitched": {
+    "width": 750,
+    "height": 1000
+  },
+  "slim": {
+    "width": 1024,
+    "height": 1024
+  },
+  "birthday": {
+    "width": 1000,
+    "height": 1000
+  },
+  "heat-press": {
+    "width": 1500,
+    "height": 832
+  },
+  "business": {
+    "width": 1000,
+    "height": 1000
+  }
+}

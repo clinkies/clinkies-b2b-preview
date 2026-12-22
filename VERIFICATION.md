@@ -1,17 +1,17 @@
-# Verification record
+# Verification — multi-page build, 22 December 2026
 
-Checked on 22 December 2026, before publication.
+## Automated checks
 
-- Semantic structure: one H1, `lang="en-AU"`, all in-page anchors resolve, no duplicate IDs, five product cards, six manufacturing steps and ten FAQs.
-- Preview indexing: `noindex, nofollow` in HTML.
-- Media: twelve rendered image instances, eleven distinct local WebP assets. All twelve loaded successfully in the browser. Non-hero/header images use lazy loading. Files have intrinsic width and height attributes.
-- External links: all eleven distinct HTTPS destinations used by the page returned HTTP 200, including five individual products, the pricing page, contact page and current quote destination.
-- Planned permanent quote destination returned HTTP 404, so it is not used by the prototype.
-- JavaScript: syntax check passed. All six quote links resolve to the configured fallback URL in the rendered DOM.
-- Responsive browser checks: 320, 390, 768 and 1440 pixel viewports have no document horizontal overflow. Product cards, factory gallery and FAQ were inspected at mobile/desktop sizes.
-- Interaction: mobile menu expands, closes after anchor selection, and closes on Escape with focus restored to the menu button. Native FAQ opens to reveal the purchase answer. Navigation and enquiry hrefs are present directly in HTML for operation without JavaScript.
-- Browser console: no warning or error entries during the inspected local-page session.
-- Editorial review: no Australian-made statement, capacity, certifications, employee count, factory area, customer metrics or specific prices. No blanket free physical sample promise. Test printing is conditional on order arrangements.
-- Independent source review: no blocking defects reported.
+`python3 scripts/build.py` generates 25 HTML pages. `python3 scripts/check_site.py` passes for all 25: unique titles/descriptions, one H1, en-AU, noindex, shared header/footer, no local forms, local image existence and intrinsic dimensions, every internal destination and fragment, configured external links and no UTM parameters. CNAME remains clinkies.com.au.
 
-These are browser and source checks, not a formal WCAG conformance audit or an across-all-devices guarantee. Live deployment must be verified separately; this file does not assert publication.
+## Browser checks
+
+All 25 routes loaded in the Codex browser at 1440 × 1000 and 390 × 844. No horizontal document overflow on any route. One H1 on each route. No broken loaded images or console warnings/errors observed. Image file paths are also checked statically, including lazy images.
+
+Mobile navigation and nested product disclosure were opened and inspected. Shared FAQ disclosures use native details/summary. Homepage desktop/mobile and the preserved manufacturing page were visually inspected. Independent code review found three shared CSS collisions/contrast issues; outline buttons and new factory-gallery rules were scoped, and footer utility link colours corrected.
+
+## Sources and limitations
+
+Official product, collection and ordering destinations were fetched during development and returned HTTP 200; asset provenance is in ASSET-SOURCES.md. Exact dimensions are deliberately left for confirmation because official descriptions contain inconsistencies. No production lead time, physical sample entitlement, factory location/size/certification/OEM or customer counts were invented. The original wholesale main copy remains preserved.
+
+All 25 pages remain noindex, nofollow. This is prototype verification, not a claim of exhaustive accessibility certification or search readiness. Live deployment is recorded separately after upload; local checks do not establish that production has updated.

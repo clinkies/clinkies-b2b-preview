@@ -1,0 +1,179 @@
+{
+  "internal": [
+    {
+      "name": "Home",
+      "path": "/",
+      "url": "https://clinkies.com.au/",
+      "kind": "home"
+    },
+    {
+      "name": "Wholesale & Manufacturing",
+      "path": "/wholesale-manufacturing/",
+      "url": "https://clinkies.com.au/wholesale-manufacturing/",
+      "kind": "preserved"
+    },
+    {
+      "name": "Business & Corporate Events",
+      "path": "/business-stubby-holders/",
+      "url": "https://clinkies.com.au/business-stubby-holders/",
+      "kind": "guide"
+    },
+    {
+      "name": "Wedding Stubby Holders",
+      "path": "/wedding-stubby-holders/",
+      "url": "https://clinkies.com.au/wedding-stubby-holders/",
+      "kind": "guide"
+    },
+    {
+      "name": "Design & Customisation",
+      "path": "/design-customisation/",
+      "url": "https://clinkies.com.au/design-customisation/",
+      "kind": "guide"
+    },
+    {
+      "name": "Our Factory",
+      "path": "/our-factory/",
+      "url": "https://clinkies.com.au/our-factory/",
+      "kind": "guide"
+    },
+    {
+      "name": "Manufacturing Process",
+      "path": "/manufacturing-process/",
+      "url": "https://clinkies.com.au/manufacturing-process/",
+      "kind": "guide"
+    },
+    {
+      "name": "Quality Control",
+      "path": "/quality-control/",
+      "url": "https://clinkies.com.au/quality-control/",
+      "kind": "guide"
+    },
+    {
+      "name": "Products",
+      "path": "/products/",
+      "url": "https://clinkies.com.au/products/",
+      "kind": "guide"
+    },
+    {
+      "name": "Pricing",
+      "path": "/pricing/",
+      "url": "https://clinkies.com.au/pricing/",
+      "kind": "guide"
+    },
+    {
+      "name": "About Us",
+      "path": "/about/",
+      "url": "https://clinkies.com.au/about/",
+      "kind": "guide"
+    },
+    {
+      "name": "FAQ",
+      "path": "/faq/",
+      "url": "https://clinkies.com.au/faq/",
+      "kind": "guide"
+    },
+    {
+      "name": "Contact",
+      "path": "/contact/",
+      "url": "https://clinkies.com.au/contact/",
+      "kind": "guide"
+    },
+    {
+      "name": "3mm Foldable Stubby Holders",
+      "path": "/products/3mm-foldable/",
+      "url": "https://clinkies.com.au/products/3mm-foldable/",
+      "kind": "product"
+    },
+    {
+      "name": "3mm Fully Stitched Stubby Holders",
+      "path": "/products/3mm-fully-stitched/",
+      "url": "https://clinkies.com.au/products/3mm-fully-stitched/",
+      "kind": "product"
+    },
+    {
+      "name": "3mm Slim Stubby Holders",
+      "path": "/products/3mm-slim/",
+      "url": "https://clinkies.com.au/products/3mm-slim/",
+      "kind": "product"
+    },
+    {
+      "name": "5mm Standard Stubby Holders",
+      "path": "/products/5mm-standard/",
+      "url": "https://clinkies.com.au/products/5mm-standard/",
+      "kind": "product"
+    },
+    {
+      "name": "5mm Overlocked Stubby Holders",
+      "path": "/products/5mm-overlocked/",
+      "url": "https://clinkies.com.au/products/5mm-overlocked/",
+      "kind": "product"
+    },
+    {
+      "name": "Birthdays",
+      "path": "/occasions/birthdays/",
+      "url": "https://clinkies.com.au/occasions/birthdays/",
+      "kind": "occasion"
+    },
+    {
+      "name": "Hens & Bucks Parties",
+      "path": "/occasions/hens-bucks/",
+      "url": "https://clinkies.com.au/occasions/hens-bucks/",
+      "kind": "occasion"
+    },
+    {
+      "name": "Sporting Clubs",
+      "path": "/occasions/sporting-clubs/",
+      "url": "https://clinkies.com.au/occasions/sporting-clubs/",
+      "kind": "occasion"
+    },
+    {
+      "name": "Pet Lovers",
+      "path": "/occasions/pet-lovers/",
+      "url": "https://clinkies.com.au/occasions/pet-lovers/",
+      "kind": "occasion"
+    },
+    {
+      "name": "Funny Face",
+      "path": "/occasions/funny-face/",
+      "url": "https://clinkies.com.au/occasions/funny-face/",
+      "kind": "occasion"
+    },
+    {
+      "name": "Hand Drawn",
+      "path": "/occasions/hand-drawn/",
+      "url": "https://clinkies.com.au/occasions/hand-drawn/",
+      "kind": "occasion"
+    },
+    {
+      "name": "Baby Shower",
+      "path": "/occasions/baby-shower/",
+      "url": "https://clinkies.com.au/occasions/baby-shower/",
+      "kind": "occasion"
+    }
+  ],
+  "external": {
+    "design": "https://clinkies.com/product/design-your-own-stubby-holder/",
+    "quote": "https://clinkies.com/quote-custom-business-stubby-holders/",
+    "pricing": "https://clinkies.com/price-list/",
+    "shop": "https://clinkies.com/collections/personalised-stubby-holders/",
+    "wedding": "https://clinkies.com/collections/wedding-stubby-holders/",
+    "business": "https://clinkies.com/collections/corporate-stubby-holders/",
+    "contact": "https://clinkies.com/contact/",
+    "reviews": "https://clinkies.com/reviews/",
+    "official": "https://clinkies.com/",
+    "email": "mailto:info@clinkies.com",
+    "foldable": "https://clinkies.com/product/3mm-personalised-neoprene-foldable-stubby-holder/",
+    "stitched": "https://clinkies.com/product/3mm-fully-stitched-custom-stubby-holder/",
+    "slim": "https://clinkies.com/product/personalised-3mm-neoprene-slim-stubby-holders-australia/",
+    "standard": "https://clinkies.com/product/custom-5mm-neoprene-standard-stubby-holder/",
+    "overlocked": "https://clinkies.com/product/5mm-custom-printed-neoprene-overlocked-stubby-holder/",
+    "birthday": "https://clinkies.com/collections/birthday-stubby-holders/",
+    "hens-bucks": "https://clinkies.com/collections/hens-bucks-parties/",
+    "sport": "https://clinkies.com/collections/sports-stubby-holders/",
+    "pets": "https://clinkies.com/collections/pets-lover-stubby-holders/",
+    "funny-face": "https://clinkies.com/collections/funny-face-stubby-holders/",
+    "hand-drawn": "https://clinkies.com/collections/hand-drawn-stubby-holders/",
+    "baby-shower": "https://clinkies.com/collections/baby-shower-stubby-holders/",
+    "making-source": "https://clinkies.com/how-custom-stubby-holders-are-made/"
+  }
+}
