@@ -1,5 +1,5 @@
 """Build static HTML from shared components and original, editable page content."""
-import json,html,re,struct
+import json,html,re,struct,hashlib
 from editorial_home import render_home
 from editorial_pages import render_page, seo_head
 from pathlib import Path
@@ -54,6 +54,10 @@ def build(p):
  footer=footer.replace('>CLINKIES</a>','>'+image('logo','Clinkies',False)+'</a>')
  robots='index, follow' if CFG['indexing'][p['slug']]['approved'] and not CFG['preview'] else CFG['robots']
  doc=f'''<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="{robots}"><title>{e(p['title'])}</title><meta name="description" content="{e(description)}"><meta name="theme-color" content="{theme_color}"><link rel="icon" href="{prefix}assets/logo.webp"><link rel="stylesheet" href="{prefix}styles.css"><link rel="stylesheet" href="{prefix}brand.css"><script src="{prefix}script.js" defer></script>{extra}</head><body{bodyclass}>{header}{crumbs}{main}{footer}</body></html>'''
+ # Content fingerprints prevent previously cached CSS/JS from masking a published fix.
+ for asset in ['styles.css','brand.css','editorial.css','editorial-pages.css','script.js']:
+  version=hashlib.sha256((ROOT/asset).read_bytes()).hexdigest()[:12]
+  doc=doc.replace(prefix+asset+'"',prefix+asset+'?v='+version+'"')
  target=ROOT/p['slug'];target.mkdir(parents=True,exist_ok=True);(target/'index.html').write_text(doc)
 for p in PAGES:build(p)
 manifest=[{'name':p['name'],'path':'/'+PATH(p['slug']),'url':CFG['domain']+'/'+PATH(p['slug']),'kind':p.get('kind','guide')} for p in PAGES]

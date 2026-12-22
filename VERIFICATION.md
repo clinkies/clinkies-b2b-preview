@@ -11,3 +11,11 @@ All25 external HTTP destinations returned200; mailto syntax only was checked. Pu
 Local PerformanceObserver probes sampled homepage, product and manufacturing pages at1440/390px without resource caching or CPU/network throttling. These are local lab observations, not field CWV or an INP assessment. A single mobile homepage CLS outlier0.249 was not reproduced in five same-width cold reloads (all0) or four viewport transition checks. Production field testing remains necessary; no Core Web Vitals pass is claimed.
 
 Product close-ups/confirmed dimensions, additional authorised client cases, before/after design assets and brand history remain material gaps. See MATERIALS-NEEDED.md. No new prices, ratings, fake cases or unsupported factory facts were added.
+
+## Contrast correction follow-up
+
+The earlier checks missed actual text contrast on preserved wholesale sections. A browser computed-style regression scan reproduced ivory text on ivory cards and charcoal text on a charcoal quality panel. Explicit light/dark foreground palettes now correct those sections, secondary labels and notes. Card padding and dark CTA hierarchy were repaired. Homepage decorative marks were darkened; guide product cards no longer inherit the homepage last-card mobile span.
+
+A read-only DOM contrast probe is stored in scripts/contrast-probe.js for browser-driven regression checks. It composites solid background colours through ancestors and checks ordinary text at4.5:1, large text at3:1. Image/gradient backgrounds and general accessibility conformance require visual review. All25 pages at five widths passed this text scan and document-overflow checks. The three supplied problem regions were also visually checked. This is not an exhaustive WCAG certification.
+
+Local CSS caching was observed during verification. Generated stylesheet/script URLs now use content fingerprints; check_site.py verifies that each fingerprint matches its file. This prevents a fresh page from silently using an old style version after deployment.

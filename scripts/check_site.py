@@ -1,8 +1,8 @@
 """Validate every generated page without third-party dependencies."""
-import json,re
+import json,re,hashlib
 from pathlib import Path
 from html.parser import HTMLParser
-from urllib.parse import urlsplit,unquote
+from urllib.parse import urlsplit,unquote,parse_qs
 ROOT=Path(__file__).resolve().parents[1]
 class Document(HTMLParser):
  def __init__(self,text):
@@ -21,6 +21,10 @@ def check():
   descriptions += [a.get('content') for t,a in d.tags if t=='meta' and a.get('name')=='description']
   need('brand-header' in text and 'brand-footer' in text,'shared shell');need(not any(t=='form' for t,a in d.tags),'no local forms')
   for tag,a in d.tags:
+   if (tag=='link' and a.get('rel')=='stylesheet') or (tag=='script' and a.get('src')):
+    asset_url=urlsplit(a.get('href') or a.get('src'));asset=f.parent/unquote(asset_url.path)
+    need(asset.is_file(),'missing stylesheet/script')
+    if asset.is_file():need(parse_qs(asset_url.query).get('v')==[hashlib.sha256(asset.read_bytes()).hexdigest()[:12]],'stale stylesheet/script version')
    if tag=='img':
     need(bool(a.get('alt')) and bool(a.get('width')) and bool(a.get('height')),'image attributes')
     need((f.parent/a.get('src','')).is_file(),'missing image '+a.get('src',''))
