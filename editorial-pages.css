@@ -177,3 +177,32 @@
  .wholesale-editorial .product-copy{padding:18px 12px}
  .wholesale-editorial .product-help h3,.wholesale-editorial .quality-visual-note p{font-size:28px}
 }
+
+/* Compact, flat capsule buttons with consistent primary/secondary hierarchy. */
+.editorial .e-button,.editorial .brand-header .button,.editorial .brand-footer .button,.wholesale-editorial .button{
+ display:inline-flex;align-items:center;justify-content:center;gap:0;
+ min-height:48px;min-width:190px;padding:12px 28px;border-width:1px;border-style:solid;
+ border-radius:999px;font-size:15px;font-weight:600;line-height:1.35;letter-spacing:-.02em;
+ text-align:center;text-decoration:none;box-shadow:none;transform:none;
+ transition:background-color .18s ease,border-color .18s ease,color .18s ease;
+}
+.editorial .brand-header .button{min-height:44px;min-width:154px;padding:11px 24px;font-size:14px}
+.editorial .e-button-secondary,.wholesale-editorial .button-outline{background:transparent;border-color:var(--ink);color:var(--ink)!important}
+.editorial .e-product .e-text-link{
+ display:flex;align-items:center;justify-content:center;min-height:44px;padding:11px 16px;
+ border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--ivory);
+ font:600 13px/1.35 var(--sans);letter-spacing:-.02em;text-decoration:none;
+ transition:background-color .18s ease,border-color .18s ease,color .18s ease;
+}
+.editorial .e-button:hover,.editorial .brand-header .button:hover,.editorial .brand-footer .button:hover,.wholesale-editorial .button:hover{background:var(--ink);border-color:var(--ink);color:var(--ivory)!important;box-shadow:none}
+.editorial .e-button-secondary:hover,.wholesale-editorial .button-outline:hover{background:var(--ink);border-color:var(--ink);color:var(--ivory)!important}
+.editorial .e-product .e-text-link:hover{background:var(--accent);border-color:var(--accent);color:var(--ivory)}
+.wholesale-editorial .final-cta .button:hover,.wholesale-editorial .product-help .button:hover,.editorial .brand-footer .button:hover{background:var(--ivory);border-color:var(--ivory);color:var(--ink)!important}
+.editorial .e-button:focus-visible,.editorial .e-product .e-text-link:focus-visible,.editorial .brand-header .button:focus-visible,.editorial .brand-footer .button:focus-visible,.wholesale-editorial .button:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:1100px){.editorial .e-product .e-text-link{font-size:12px;padding-inline:10px}}
+@media(max-width:767px){
+ .editorial .e-button,.editorial .brand-footer .button,.wholesale-editorial .button{min-height:48px;min-width:0;padding:12px 24px;font-size:14px}
+ .editorial .e-product .e-text-link{min-height:44px;font-size:12px;padding:10px 5px;letter-spacing:-.03em}
+ .editorial .e-hero .e-actions,.editorial .p-hero .e-actions{max-width:360px}
+}
+@media(prefers-reduced-motion:reduce){.editorial .e-button,.editorial .e-product .e-text-link,.editorial .brand-header .button,.editorial .brand-footer .button,.wholesale-editorial .button{transition:none}}
