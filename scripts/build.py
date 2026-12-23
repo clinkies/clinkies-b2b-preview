@@ -16,8 +16,11 @@ def build(p):
  def internal(slug,label=None,cls=''):return f'<a class="{cls}" href="{link(slug)}">{e(label or BY[slug]["name"])}</a>'
  def image(key,alt,hero=False):
   dimensions=json.loads((ROOT/'src/asset-dimensions.json').read_text())[key]
-  w,h=dimensions['width'],dimensions['height']
-  return f'<img src="{prefix}assets/{key}.webp" alt="{e(alt)}" width="{w}" height="{h}" '+('fetchpriority="high"' if hero else 'loading="lazy"')+' decoding="async">'
+  w,h=dimensions['width'],dimensions['height'];filename=key+'.webp'
+  if key in ('stitched','slim'):
+   asset=json.loads((ROOT/'src/editorial-assets.json').read_text())[key]
+   filename=asset['small'];w=asset['small_width'];h=round(asset['height']*w/asset['width'])
+  return f'<img src="{prefix}assets/{filename}" alt="{e(alt)}" width="{w}" height="{h}" '+('fetchpriority="high"' if hero else 'loading="lazy"')+' decoding="async">'
  def group(title,slugs):
   if title=='Products':
    cards=''.join('<a class="nav-product" href="'+link(x['slug'])+'">'+image(key,x['name'])+'<span>'+e(x['name'].replace(' Stubby Holders',''))+'</span></a>' for key,x in PRODUCTS.items())
@@ -46,6 +49,8 @@ def build(p):
    tag=match.group(0);key=re.search(r'assets/([^"/]+)\.webp',tag)
    if not key or key[1] not in assets:return tag
    a=assets[key[1]]
+   tag=re.sub(r'\bwidth="[^"]+"','width="'+str(a['width'])+'"',tag)
+   tag=re.sub(r'\bheight="[^"]+"','height="'+str(a['height'])+'"',tag)
    return tag.replace('src="'+prefix+'assets/'+key[1]+'.webp"','src="'+prefix+'assets/'+a['file']+'" srcset="'+prefix+'assets/'+a['small']+' '+str(a['small_width'])+'w, '+prefix+'assets/'+a['file']+' '+str(a['width'])+'w" sizes="(max-width: 767px) 90vw, 50vw"')
   main=re.sub(r'<img\b[^>]+>',responsive_preserved,main)
 

@@ -79,3 +79,10 @@ Public customer photographs remain source-labelled; no unpublished client brief 
 - File: `assets/clinkies-c-icon.png` (300 × 300, unchanged original).
 - Source: https://clinkies.com/wp-content/uploads/2026/07/cropped-783a5a32-ffc9-4129-bd46-6b1526b5238c-300x300.png
 - Reused by owner request for browser favicon and Apple touch icon.
+
+## Corrected product photographs — 23 December 2026
+
+The owner supplied the following style-specific images. These replace the previous Fully Stitched and Slim photos in all generated pages, recommendations, product navigation and social previews. Original photos are resized proportionally, without cropping or design changes, and served as 1200px / 480px WebP variants.
+
+- stitched: `assets/clinkies-3mm-fully-stitched-product.webp` and `assets/clinkies-3mm-fully-stitched-product-480.webp` — https://clinkies.com/wp-content/uploads/2026/07/3mm-Fully-Stitched-3-scaled.jpg
+- slim: `assets/clinkies-3mm-slim-product.webp` and `assets/clinkies-3mm-slim-product-480.webp` — https://clinkies.com/wp-content/uploads/2026/10/3mm-Slim-Stubby-Holder.webp

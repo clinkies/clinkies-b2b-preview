@@ -80,20 +80,20 @@
     "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
   },
   "stitched": {
-    "file": "clinkies-stitched-stubby-holders.webp",
-    "small": "clinkies-stitched-stubby-holders-480.webp",
-    "width": 750,
-    "height": 1000,
-    "small_width": 360,
-    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+    "file": "clinkies-3mm-fully-stitched-product.webp",
+    "small": "clinkies-3mm-fully-stitched-product-480.webp",
+    "width": 1200,
+    "height": 1200,
+    "small_width": 480,
+    "source": "https://clinkies.com/wp-content/uploads/2026/07/3mm-Fully-Stitched-3-scaled.jpg"
   },
   "slim": {
-    "file": "clinkies-slim-stubby-holders.webp",
-    "small": "clinkies-slim-stubby-holders-480.webp",
-    "width": 1024,
-    "height": 1024,
+    "file": "clinkies-3mm-slim-product.webp",
+    "small": "clinkies-3mm-slim-product-480.webp",
+    "width": 1200,
+    "height": 1200,
     "small_width": 480,
-    "source": "Existing Clinkies project asset; see ASSET-SOURCES.md"
+    "source": "https://clinkies.com/wp-content/uploads/2026/10/3mm-Slim-Stubby-Holder.webp"
   },
   "standard": {
     "file": "clinkies-standard-stubby-holders.webp",
