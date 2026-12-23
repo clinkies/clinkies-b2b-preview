@@ -19,7 +19,7 @@ python3 -m http.server 8765
 - `src/wholesale.html`: preserved original manufacturing-page main content. External links use `{{external:key}}` placeholders resolved by the builder.
 - `scripts/build.py`: shared header, navigation, breadcrumbs and footer.
 - `scripts/editorial_home.py`, `scripts/editorial_pages.py`: shared homepage/page components, style comparisons, FAQs and JSON-LD/OG/canonical metadata.
-- `editorial.css`, `editorial-pages.css`: approved warm ivory, beige and charcoal design system and responsive layouts.
+- `editorial.css`, `editorial-pages.css`: warm ivory, beige and charcoal design system, warm-orange primary CTAs, and responsive layouts.
 - `src/editorial-assets.json`: official photo provenance, responsive variants and dimensions.
 - `assets/fonts/`: self-hosted Cormorant Garamond and Inter with OFL licences.
 - `styles.css`: original manufacturing design, retained.

@@ -25,3 +25,9 @@ Local CSS caching was observed during verification. Generated stylesheet/script 
 On 22 December 2026 the owner replaced the prior preview-only instruction and requested all25 existing pages open for crawling and indexing. All25 current approvals are true, preview is false, generated robots meta tags are index,follow, the XML sitemap contains all25 verified self-canonical pages, and robots.txt allows public crawling. Canonical URLs, page paths, CNAME and DNS remain unchanged. The footer preview label was removed.
 
 Four indexing-policy tests cover approved live pages, preview overrides, unapproved/unverified exclusions and cross-domain canonical exclusion from the sitemap. Existing HTML/metadata/link checks now validate the configured robots state instead of requiring preview noindex. Search engine submission and actual indexing are separate from this release; neither is claimed.
+
+## Button refinement — 23 December 2026
+
+Removed decorative external-link and text-link arrows from shared generated components. Functional menu disclosure indicators remain. Primary CTAs now use warm orange (#B94C18) with ivory text (contrast approximately4.82:1),6px corners, stronger type, consistent padding and subtle hover states; secondary CTAs retain a neutral outline. Header, footer and preserved wholesale CTAs use the shared system.
+
+All25 pages across1440/1280/768/390/375px passed browser text-contrast and document/button-overflow checks (125 combinations). No decorative arrows remain in link text; no console warnings/errors observed. Canonicals, all25 index,follow decisions, transaction destinations and CNAME remain unchanged.

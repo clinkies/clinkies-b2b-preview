@@ -14,3 +14,12 @@
 @media(max-width:767px){.wholesale-editorial .audience-grid{gap:16px}.wholesale-editorial .audience-card{padding:20px}.wholesale-editorial .audience-card p{font-size:15px}.wholesale-editorial .product-help h3{font-size:32px}.wholesale-editorial .quality-visual-note p{font-size:32px}}
 /* The homepage's featured final card must not change two-card guide layouts. */
 @media(max-width:767px){.p-products .e-product:last-child{grid-column:auto;display:block}.p-products .e-product:last-child .e-product-copy{padding-top:14px}.p-products .e-product:last-child h3{min-height:52px}}
+
+/* Shared CTA system: warm orange, clean labels and a quieter outlined alternative. */
+.editorial .e-button,.editorial .brand-header .button,.editorial .brand-footer .button,.wholesale-editorial .button{background:var(--accent);border:1px solid var(--accent);color:var(--ivory)!important;border-radius:var(--button-radius);min-height:52px;padding:14px 24px;font-family:var(--sans);font-size:14px;font-weight:600;line-height:1.4;letter-spacing:.01em;box-shadow:0 3px 8px rgb(48 46 43 / 8%);transition:background .15s,border-color .15s,box-shadow .15s}
+.editorial .brand-header .button{min-height:46px;font-size:13px;padding:13px 22px}
+.editorial .e-button:hover,.editorial .brand-header .button:hover,.editorial .brand-footer .button:hover,.wholesale-editorial .button:hover{background:var(--accent-hover);border-color:var(--accent-hover);box-shadow:0 4px 12px rgb(48 46 43 / 12%)}
+.editorial .e-button-secondary,.wholesale-editorial .button-outline{background:transparent;border-color:#8d7e6c;color:var(--ink)!important;box-shadow:none}
+.editorial .e-button-secondary:hover,.wholesale-editorial .button-outline:hover{background:var(--beige);border-color:var(--ink);box-shadow:none}
+.editorial .e-text-link,.wholesale-editorial .text-link{text-underline-offset:5px}
+@media(max-width:767px){.editorial .e-button,.editorial .brand-footer .button,.wholesale-editorial .button{font-size:13px;min-height:50px;padding:13px 16px}}

@@ -12,7 +12,7 @@ PATH=lambda slug:slug+'/' if slug else ''
 def build(p):
  depth=len(p['slug'].split('/')) if p['slug'] else 0; prefix='../'*depth
  def link(slug):return prefix+PATH(slug) or './'
- def external(key,label,cls='button button-primary'):return f'<a class="{cls}" data-external="{key}" href="{e(CFG["external_links"][key])}">{e(label)}<span aria-hidden="true"> ↗</span></a>'
+ def external(key,label,cls='button button-primary'):return f'<a class="{cls}" data-external="{key}" href="{e(CFG["external_links"][key])}">{e(label)}</a>'
  def internal(slug,label=None,cls=''):return f'<a class="{cls}" href="{link(slug)}">{e(label or BY[slug]["name"])}</a>'
  def image(key,alt,hero=False):
   dimensions=json.loads((ROOT/'src/asset-dimensions.json').read_text())[key]
