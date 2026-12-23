@@ -58,7 +58,7 @@ def build(p):
  header=header.replace('Request a Quote','Get a Quote')
  footer=footer.replace('>CLINKIES</a>','>'+image('logo','Clinkies',False)+'</a>')
  robots=page_robots(CFG,p['slug'])
- doc=f'''<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="{robots}"><title>{e(p['title'])}</title><meta name="description" content="{e(description)}"><meta name="theme-color" content="{theme_color}"><link rel="icon" href="{prefix}assets/logo.webp"><link rel="stylesheet" href="{prefix}styles.css"><link rel="stylesheet" href="{prefix}brand.css"><script src="{prefix}script.js" defer></script>{extra}</head><body{bodyclass}>{header}{crumbs}{main}{footer}</body></html>'''
+ doc=f'''<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="{robots}"><title>{e(p['title'])}</title><meta name="description" content="{e(description)}"><meta name="theme-color" content="{theme_color}"><link rel="icon" type="image/png" sizes="300x300" href="{prefix}assets/clinkies-c-icon.png"><link rel="apple-touch-icon" href="{prefix}assets/clinkies-c-icon.png"><link rel="stylesheet" href="{prefix}styles.css"><link rel="stylesheet" href="{prefix}brand.css"><script src="{prefix}script.js" defer></script>{extra}</head><body{bodyclass}>{header}{crumbs}{main}{footer}</body></html>'''
  # Content fingerprints prevent previously cached CSS/JS from masking a published fix.
  for asset in ['styles.css','brand.css','editorial.css','editorial-pages.css','script.js']:
   version=hashlib.sha256((ROOT/asset).read_bytes()).hexdigest()[:12]

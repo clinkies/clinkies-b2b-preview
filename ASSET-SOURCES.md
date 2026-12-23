@@ -73,3 +73,9 @@ Responsive WebP variants are defined in `src/editorial-assets.json`. Existing so
 - customer-overlocked: https://clinkies.com/wp-content/uploads/2026/08/1bff10ae-e40f-4ec3-96d9-fb5dc97b0511_01.jpeg
 
 Public customer photographs remain source-labelled; no unpublished client brief or product dimension is inferred from them. Three short review excerpts and their dates are recorded in `src/homepage-evidence.json`; no aggregate rating or review count is claimed. Self-hosted Cormorant Garamond and Inter use their included OFL licences in `assets/fonts/`.
+
+## Original C favicon
+
+- File: `assets/clinkies-c-icon.png` (300 × 300, unchanged original).
+- Source: https://clinkies.com/wp-content/uploads/2026/07/cropped-783a5a32-ffc9-4129-bd46-6b1526b5238c-300x300.png
+- Reused by owner request for browser favicon and Apple touch icon.
