@@ -18,7 +18,11 @@ def build(p):
   dimensions=json.loads((ROOT/'src/asset-dimensions.json').read_text())[key]
   w,h=dimensions['width'],dimensions['height']
   return f'<img src="{prefix}assets/{key}.webp" alt="{e(alt)}" width="{w}" height="{h}" '+('fetchpriority="high"' if hero else 'loading="lazy"')+' decoding="async">'
- def group(title,slugs):return f'<details class="nav-group"><summary>{title}</summary><div class="nav-dropdown">'+''.join(internal(s) for s in slugs)+'</div></details>'
+ def group(title,slugs):
+  if title=='Products':
+   cards=''.join('<a class="nav-product" href="'+link(x['slug'])+'">'+image(key,x['name'])+'<span>'+e(x['name'].replace(' Stubby Holders',''))+'</span></a>' for key,x in PRODUCTS.items())
+   return '<details class="nav-group nav-products"><summary>Products</summary><div class="nav-dropdown"><div class="nav-product-heading">'+internal('products','Explore all styles')+'<span>Find the right fit for your design.</span></div><div class="nav-product-grid">'+cards+'</div></div></details>'
+  return f'<details class="nav-group"><summary>{title}</summary><div class="nav-dropdown">'+''.join(internal(s) for s in slugs)+'</div></details>'
  scenarios=['wedding-stubby-holders','business-stubby-holders']+[x['slug'] for x in PAGES if x.get('kind')=='occasion']
  header=f'''<a class="skip-link" href="#main">Skip to content</a><header class="brand-header"><div class="container brand-bar"><a class="brand" aria-label="Clinkies home" href="{link('')}">{image('logo','Clinkies',True)}</a><button class="brand-menu-toggle" aria-expanded="false" aria-controls="brand-nav">Menu <span aria-hidden="true">☰</span></button><nav id="brand-nav" class="brand-nav" aria-label="Main navigation">{group('Products',['products']+[x['slug'] for x in PRODUCTS.values()])}{group('Occasions',scenarios)}{group('Manufacturing',['wholesale-manufacturing','our-factory','manufacturing-process','quality-control'])}{group('Explore',['design-customisation','pricing','about','faq','contact'])}{external('quote','Request a Quote')}</nav></div></header>'''
  footer='<footer class="brand-footer"><div class="container"><div class="footer-heading">'+internal('','CLINKIES','footer-wordmark')+'<p>Your design. Our factory.<br>Custom neoprene stubby holders for Australia.</p>'+external('shop','Visit the Official Shop','button button-light')+'</div><div class="footer-sitemap">'
