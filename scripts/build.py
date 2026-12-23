@@ -54,7 +54,7 @@ def build(p):
  description=p['description']; description=description if len(description)<180 else description[:156].rsplit(' ',1)[0]+'.'
  extra=seo_head(p,CFG,BY,prefix)+'<link rel="stylesheet" href="'+prefix+'editorial.css"><link rel="stylesheet" href="'+prefix+'editorial-pages.css">'
  bodyclass=' class="editorial'+(' wholesale-editorial' if p.get('kind')=='preserved' else '')+'"'
- theme_color='#FAF8F4'
+ theme_color='#FDFAF3'
  header=header.replace('Request a Quote','Get a Quote')
  footer=footer.replace('>CLINKIES</a>','>'+image('logo','Clinkies',False)+'</a>')
  robots=page_robots(CFG,p['slug'])

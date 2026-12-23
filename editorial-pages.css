@@ -206,3 +206,37 @@
  .editorial .e-hero .e-actions,.editorial .p-hero .e-actions{max-width:360px}
 }
 @media(prefers-reduced-motion:reduce){.editorial .e-button,.editorial .e-product .e-text-link,.editorial .brand-header .button,.editorial .brand-footer .button,.wholesale-editorial .button{transition:none}}
+
+/* Reference palette: cream and charcoal, with the owner's sampled orange accent. */
+.editorial{--accent-soft:#fff0d4;--olive:#2d3a27}
+.editorial .e-announcement{background:var(--olive);color:var(--ivory)}
+.editorial .e-announcement span{color:var(--accent)}
+.editorial .e-hero,.editorial .e-design,.editorial .e-final,.editorial .p-range,.editorial .p-directions,.editorial .p-related{background:var(--beige)}
+.editorial .e-benefits .e-container>div,.editorial .e-reviews{background:var(--beige)}
+.editorial .e-product-image{background:var(--beige)}
+.editorial .e-benefits svg{background:var(--accent);color:var(--ink);width:38px;height:38px;padding:8px;border-radius:50%;flex-shrink:0}
+.editorial .e-hero .e-kicker:before,.editorial .e-section-head .e-kicker:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:9px;vertical-align:1px}
+.editorial .e-hero h1 em{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:7px}
+.editorial .e-text-link,.wholesale-editorial .text-link{border-bottom-color:var(--accent)}
+.editorial .e-capabilities svg{color:var(--ink);background:var(--accent-soft);border-radius:5px}
+.editorial .e-quote-mark{color:var(--ink)}
+.editorial .e-review{border-top:3px solid var(--accent)}
+.editorial .e-final{border-top:3px solid var(--accent)}
+.editorial .brand-footer{background:var(--ink)}
+.editorial .footer-sitemap h2{color:var(--accent)}
+.editorial .nav-dropdown a:hover{background:var(--beige)}
+.editorial .nav-product-heading>a:hover{background:transparent;text-decoration-color:var(--accent)}
+.editorial .e-button,.editorial .brand-header .button,.wholesale-editorial .button{background:var(--ink);border-color:var(--ink);color:var(--ivory)!important}
+.editorial .e-button-secondary,.wholesale-editorial .button-outline{background:transparent;color:var(--ink)!important;border-color:var(--ink)}
+.editorial .brand-footer .button,.wholesale-editorial .product-help .button,.wholesale-editorial .final-cta .button{background:var(--ivory);border-color:var(--ivory);color:var(--ink)!important}
+.editorial .e-button:hover,.editorial .brand-header .button:hover,.editorial .brand-footer .button:hover,.wholesale-editorial .button:hover,.editorial .e-product .e-text-link:hover{background:var(--accent);border-color:var(--accent);color:var(--ink)!important}
+.editorial .e-button:focus-visible,.editorial .e-product .e-text-link:focus-visible,.editorial .brand-header .button:focus-visible,.wholesale-editorial .button:focus-visible{outline-color:var(--ink)}
+.editorial .brand-footer a:focus-visible,.wholesale-editorial .product-help .button:focus-visible,.wholesale-editorial .final-cta .button:focus-visible{outline-color:var(--accent)}
+.wholesale-editorial{--green:#262323;--green-deep:#1b1919;--cream:#fdfaf3;--sage:#f3f0e6}
+.wholesale-editorial .hero-subtitle,.wholesale-editorial .small-note{color:var(--muted)}
+.wholesale-editorial .benefits,.wholesale-editorial .audiences,.wholesale-editorial .customisation,.wholesale-editorial .wholesale{background:var(--beige)}
+.wholesale-editorial .benefits svg{color:var(--ink)}
+.wholesale-editorial .product-help .eyebrow,.wholesale-editorial .quality-visual-note .eyebrow,.wholesale-editorial .final-cta .eyebrow{color:var(--accent)}
+.wholesale-editorial .product-tag{background:var(--accent);color:var(--ink)}
+.wholesale-editorial .audience-card{border-top:3px solid var(--accent)}
+@media(max-width:767px){.editorial .e-benefits svg{width:34px;height:34px;padding:7px}.editorial .e-hero h1 em{text-decoration-thickness:2px;text-underline-offset:5px}}
